@@ -9,7 +9,7 @@
 
 <p align="center">
   <a href="https://keyboardmonkey.github.io/vibe-artifacts/"><img alt="Live on GitHub Pages" src="https://img.shields.io/badge/live-GitHub%20Pages-1f6feb?style=for-the-badge&amp;logo=github&amp;logoColor=white"></a>
-  <img alt="19 pages" src="https://img.shields.io/badge/pages-19-A3242B?style=for-the-badge">
+  <img alt="20 pages" src="https://img.shields.io/badge/pages-20-A3242B?style=for-the-badge">
   <img alt="Build step: none" src="https://img.shields.io/badge/build%20step-none-2E9E63?style=for-the-badge">
   <img alt="Languages: English, Urdu, German" src="https://img.shields.io/badge/languages-EN%20%C2%B7%20UR%20%C2%B7%20DE-7C66DC?style=for-the-badge">
   <a href="https://github.com/KeyboardMonkey/vibe-artifacts/commits/main"><img alt="Last commit" src="https://img.shields.io/github/last-commit/KeyboardMonkey/vibe-artifacts?style=for-the-badge&amp;color=E59A12"></a>
@@ -34,24 +34,24 @@
 <table>
   <tr>
     <td width="44%" valign="top">
-      <a href="https://keyboardmonkey.github.io/vibe-artifacts/newborn-care/">
+      <a href="https://keyboardmonkey.github.io/vibe-artifacts/black-friday-de/">
         <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="./assets/readme/newborn-care-dark.png">
-          <img alt="Preview of Newborn Care · نوزائیدہ کی خوراک" src="./assets/readme/newborn-care-light.png" width="100%">
+          <source media="(prefers-color-scheme: dark)" srcset="./assets/readme/black-friday-de-dark.png">
+          <img alt="Preview of Black Friday 2026: the Germany deal check" src="./assets/readme/black-friday-de-light.png" width="100%">
         </picture>
       </a>
     </td>
     <td valign="top">
-      <h3>Newborn Care · نوزائیدہ کی خوراک</h3>
-      <p><b>Formula milk chart for a newborn boy, in Urdu.</b> How much, how often and how to make the bottle, from day one to week thirteen.</p>
+      <h3>Black Friday 2026: the Germany deal check</h3>
+      <p><b>A 34-deal tracker, re-checked for buying from Germany.</b> Which deals held up in 2026, what they cost in euros, and which to skip.</p>
       <ul>
-        <li>🍒 Stomach size by day: cherry, walnut, apricot, egg</li>
-        <li>🍼 Week 1 per feed, then a weekly bar chart from WHO boy medians</li>
-        <li>🧪 WHO 8-step bottle prep: 70 °C water, 2-hour rule</li>
-        <li>🇵🇰 Pakistan-specific: ghutti and honey, load-shedding, summer heat</li>
-        <li>🌗 Light and dark mode, right-to-left, phone-friendly</li>
+        <li>🏷️ Price stickers that cross out the tracker's wrong discounts</li>
+        <li>🎚️ Value sliders that re-rank the shortlist as you drag</li>
+        <li>🧺 A basket that adds up the total and your savings</li>
+        <li>🔎 All 34 deals: search, filter, sort, sources</li>
+        <li>🌗 Light and dark mode, phone-friendly</li>
       </ul>
-      <p><a href="https://keyboardmonkey.github.io/vibe-artifacts/newborn-care/"><b>Open Newborn Care ↗</b></a> &nbsp;·&nbsp; <a href="./newborn-care">source and sources</a></p>
+      <p><a href="https://keyboardmonkey.github.io/vibe-artifacts/black-friday-de/"><b>Open the deal check ↗</b></a> &nbsp;·&nbsp; <a href="./black-friday-de">source and sources</a></p>
     </td>
   </tr>
 </table>
@@ -92,16 +92,17 @@
 | **[KG Guide](https://keyboardmonkey.github.io/vibe-artifacts/kg-guide/)** | Für die Eltern: Kindergeld (child benefit) guide for non-EU parents | [`kg-guide`](./kg-guide) |
 | **[Vorfahrt](https://keyboardmonkey.github.io/vibe-artifacts/vorfahrt/)** | Right of way: understanding driving priority in Germany | [`vorfahrt`](./vorfahrt) |
 | **[Baby Eyesight Simulator](https://babyvision.bukhari.dev/)** | Stages of visual development in babies | [`babyvision`](https://github.com/KeyboardMonkey/babyvision) |
-| **[Newborn Care · نوزائیدہ کی خوراک](https://keyboardmonkey.github.io/vibe-artifacts/newborn-care/)** 🆕 | Formula milk guide in Urdu: daily and weekly amounts, bottle prep and Pakistan-specific precautions for a newborn boy | [`newborn-care`](./newborn-care) |
+| **[Newborn Care · نوزائیدہ کی خوراک](https://keyboardmonkey.github.io/vibe-artifacts/newborn-care/)** | Formula milk guide in Urdu: daily and weekly amounts, bottle prep and Pakistan-specific precautions for a newborn boy | [`newborn-care`](./newborn-care) |
 
 <a id="finance"></a>
 
-### 💶 Finance <sup>2</sup>
+### 💶 Finance <sup>3</sup>
 
 | Page | What it is | Source |
 | --- | --- | --- |
 | **[IBKR BOX](https://keyboardmonkey.github.io/vibe-artifacts/box-money/)** | Short Euro box spread calculator. Free money hack, don't tell anyone! | [`box-money`](./box-money) |
 | **[IBKR SYEP](https://keyboardmonkey.github.io/vibe-artifacts/ibkr-syep/syep-explainer.html)** | Stock Yield Enhancement Program: how the money actually moves | [`ibkr-syep`](./ibkr-syep) |
+| **[Black Friday 2026: Germany deal check](https://keyboardmonkey.github.io/vibe-artifacts/black-friday-de/)** 🆕 | 34 tech, training and security deals re-checked for buying from Germany: verified discounts, euro prices, a value ranking and a savings basket | [`black-friday-de`](./black-friday-de) |
 
 <a id="other"></a>
 
