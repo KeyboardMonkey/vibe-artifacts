@@ -1,62 +1,156 @@
-# vibe-artifacts
+<p align="center">
+  <a href="https://keyboardmonkey.github.io/vibe-artifacts/">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="./assets/readme/hero-dark.svg">
+      <img alt="vibe-artifacts: one idea, one HTML file, one link" src="./assets/readme/hero-light.svg" width="100%">
+    </picture>
+  </a>
+</p>
 
-Vibe-coded infographics, explainers and interactive single-page artifacts.
+<p align="center">
+  <a href="https://keyboardmonkey.github.io/vibe-artifacts/"><img alt="Live on GitHub Pages" src="https://img.shields.io/badge/live-GitHub%20Pages-1f6feb?style=for-the-badge&amp;logo=github&amp;logoColor=white"></a>
+  <img alt="19 pages" src="https://img.shields.io/badge/pages-19-A3242B?style=for-the-badge">
+  <img alt="Build step: none" src="https://img.shields.io/badge/build%20step-none-2E9E63?style=for-the-badge">
+  <img alt="Languages: English, Urdu, German" src="https://img.shields.io/badge/languages-EN%20%C2%B7%20UR%20%C2%B7%20DE-7C66DC?style=for-the-badge">
+  <a href="https://github.com/KeyboardMonkey/vibe-artifacts/commits/main"><img alt="Last commit" src="https://img.shields.io/github/last-commit/KeyboardMonkey/vibe-artifacts?style=for-the-badge&amp;color=E59A12"></a>
+</p>
 
-- Live: [keyboardmonkey.github.io/vibe-artifacts](https://keyboardmonkey.github.io/vibe-artifacts/)
-- Source: [github.com/KeyboardMonkey/vibe-artifacts](https://github.com/KeyboardMonkey/vibe-artifacts/tree/main)
+<p align="center">
+  <b>Infographics, explainers and calculators, each shipped as one self-contained HTML page.</b><br>
+  Open it in a browser, save it, share the link. No installs, no accounts, no tracking.
+</p>
 
-Each folder holds one self-contained HTML page. Open it on the live site or download the file and open it locally.
+<p align="center">
+  <a href="#ai-and-claude">🤖 AI and Claude</a> &nbsp;·&nbsp;
+  <a href="#security">🛡️ Security</a> &nbsp;·&nbsp;
+  <a href="#germany-and-family">👪 Germany and family</a> &nbsp;·&nbsp;
+  <a href="#finance">💶 Finance</a> &nbsp;·&nbsp;
+  <a href="#other">🧰 Other</a> &nbsp;·&nbsp;
+  <a href="#graduated">🎓 Graduated</a>
+</p>
 
-## AI and Claude
+## ✨ Latest drop
 
-| Artifact | What it is |
-| --- | --- |
-| [Claude APIs](./claude-apis/index.html) | Claude Enterprise API comparison matrix: Analytics API vs Compliance API for security auditing and governance ([v2.html](./claude-apis/v2.html)) |
-| [Opus vs Sonnet](./opus-or-sonnet/index.html) | Claude plans and models explorer: picking the right model for your use case |
-| [Claude Usage](./claude-usage/claude-limits-infographic.html) | The field manual to usage and length limits |
-| [Claude Security](./claude-security/index.html) | Claude Security: operator's field manual |
-| [LLM Data Risks](./llm-data-risks/ai-privacy-retention-guide.html) | Model training, data retention and other risks with the big three LLMs |
-| [Claude Cowork Risks](./llm-data-risks/anthropic-spyware.html) | Is Claude Cowork spyware? |
-| [LLM Fundamentals](https://llm.bukhari.dev/) | Interactive guide to how LLMs work (hosted on Vercel, source in [llm-explorer](./llm-explorer)) |
-| [Second Brain Architecture](./second-brain/second-brain.html) | Tools atlas for building a highly effective second brain for your agentic needs |
+<table>
+  <tr>
+    <td width="44%" valign="top">
+      <a href="https://keyboardmonkey.github.io/vibe-artifacts/formula-milk-urdu/">
+        <picture>
+          <source media="(prefers-color-scheme: dark)" srcset="./assets/readme/formula-milk-urdu-dark.png">
+          <img alt="Preview of the Urdu formula milk chart" src="./assets/readme/formula-milk-urdu-light.png" width="100%">
+        </picture>
+      </a>
+    </td>
+    <td valign="top">
+      <h3>ننھے شہزادے کا دودھ چارٹ</h3>
+      <p><b>Formula milk chart for a newborn boy, in Urdu.</b> How much, how often and how to make the bottle, from day one to week thirteen.</p>
+      <ul>
+        <li>🍒 Stomach size by day: cherry, walnut, apricot, egg</li>
+        <li>🍼 Week 1 per feed, then a weekly bar chart from WHO boy medians</li>
+        <li>🧪 WHO 8-step bottle prep: 70 °C water, 2-hour rule</li>
+        <li>🇵🇰 Pakistan-specific: ghutti and honey, load-shedding, summer heat</li>
+        <li>🌗 Light and dark mode, right-to-left, phone-friendly</li>
+      </ul>
+      <p><a href="https://keyboardmonkey.github.io/vibe-artifacts/formula-milk-urdu/"><b>Open the chart ↗</b></a> &nbsp;·&nbsp; <a href="./formula-milk-urdu">source and sources</a></p>
+    </td>
+  </tr>
+</table>
 
-## Security
+## 🗂️ The shelf
 
-| Artifact | What it is |
-| --- | --- |
-| [Securing AI for enterprises](./securing-ai/index.html) | Top 10 risks and controls |
-| [Breach Anatomy: Cloudflare ClickFix](./cloudflare-clickfix/index.html) | Detection, threat intel, response, IOCs and threat hunting |
-| [Slack @ RDC](./rdc-slack/index.html) | Security Slack at RDC |
+<a id="ai-and-claude"></a>
 
-## Germany and family
+### 🤖 AI and Claude <sup>8</sup>
 
-| Artifact | What it is |
-| --- | --- |
-| [KG Guide](./kg-guide/index.html) | Für die Eltern: Kindergeld (child benefit) guide for non-EU parents |
-| [Vorfahrt](./vorfahrt/index.html) | Right of way: understanding driving priority in Germany |
-| [Baby Eyesight Simulator](https://babyvision.bukhari.dev/) | Stages of visual development in babies (own repo: [babyvision](https://github.com/KeyboardMonkey/babyvision)) |
+| Page | What it is | Source |
+| --- | --- | --- |
+| **[Claude APIs](https://keyboardmonkey.github.io/vibe-artifacts/claude-apis/)** | Enterprise API comparison matrix: Analytics API vs Compliance API for security auditing and governance ([v2](https://keyboardmonkey.github.io/vibe-artifacts/claude-apis/v2.html)) | [`claude-apis`](./claude-apis) |
+| **[Opus vs Sonnet](https://keyboardmonkey.github.io/vibe-artifacts/opus-or-sonnet/)** | Claude plans and models explorer: picking the right model for your use case | [`opus-or-sonnet`](./opus-or-sonnet) |
+| **[Claude Usage](https://keyboardmonkey.github.io/vibe-artifacts/claude-usage/claude-limits-infographic.html)** | The field manual to usage and length limits | [`claude-usage`](./claude-usage) |
+| **[Claude Security](https://keyboardmonkey.github.io/vibe-artifacts/claude-security/)** | Claude Security: operator's field manual | [`claude-security`](./claude-security) |
+| **[LLM Data Risks](https://keyboardmonkey.github.io/vibe-artifacts/llm-data-risks/ai-privacy-retention-guide.html)** | Model training, data retention and other risks across the big three LLMs | [`llm-data-risks`](./llm-data-risks) |
+| **[Claude Cowork Risks](https://keyboardmonkey.github.io/vibe-artifacts/llm-data-risks/anthropic-spyware.html)** | Is Claude Cowork spyware? | [`llm-data-risks`](./llm-data-risks) |
+| **[LLM Fundamentals](https://llm.bukhari.dev/)** | Interactive guide to how LLMs work, hosted on Vercel | [`llm-explorer`](./llm-explorer) |
+| **[Second Brain Architecture](https://keyboardmonkey.github.io/vibe-artifacts/second-brain/second-brain.html)** | Tools atlas for building a second brain for agentic work | [`second-brain`](./second-brain) |
 
-## Finance
+<a id="security"></a>
 
-| Artifact | What it is |
-| --- | --- |
-| [IBKR BOX](./box-money/index.html) | Short Euro box spread calculator. Free money hack, don't tell anyone! |
-| [IBKR SYEP](./ibkr-syep/syep-explainer.html) | Stock Yield Enhancement Program: how the money actually moves |
+### 🛡️ Security <sup>2</sup>
 
-## Other
+| Page | What it is | Source |
+| --- | --- | --- |
+| **[Securing AI for enterprises](https://keyboardmonkey.github.io/vibe-artifacts/securing-ai/)** | Top 10 risks and controls | [`securing-ai`](./securing-ai) |
+| **[Breach Anatomy: Cloudflare ClickFix](https://keyboardmonkey.github.io/vibe-artifacts/cloudflare-clickfix/)** | Detection, threat intel, response, IOCs and threat hunting | [`cloudflare-clickfix`](./cloudflare-clickfix) |
+| ~~Slack @ RDC~~ | Security Slack at RDC. Retired: the page was removed from the repo on 19 Nov 2026 | |
 
-| Artifact | What it is |
-| --- | --- |
-| [Waqf Qurbani](https://waqf-qurbani.urdu.cc/) | Fiqh analysis of waqf qurbani, in Urdu (source in [waqf-qurbani](./waqf-qurbani)) |
-| [Waqf Qurbani v3](./waqf-qurbani/waqf-qurbani-fiqh-urdu-v3.html) | Urdu fiqh analysis, version 3 (same content as the live site) |
-| [Waqf Qurbani v2](./waqf-qurbani/waqf-qurbani-fiqh-urdu-v2.html) | Urdu fiqh analysis, earlier draft |
-| [Homelab LHR](./homelab-lhr/index.html) | High-redundancy network architecture for a three-storey house in Lahore |
-| [GitHub Markdown cheat sheet](./gfm/github-markdown-cheatsheet.html) | GitHub-flavoured Markdown on one page (full reference in [gfm](./gfm)) |
+<a id="germany-and-family"></a>
 
-## Moved to their own repos
+### 👪 Germany and family <sup>4</sup>
 
-| App | Live |
-| --- | --- |
-| [Nuqta](https://github.com/KeyboardMonkey/nuqta) | Roman Urdu to Urdu script keyboard that works offline: [urdu.cc](https://urdu.cc/) |
+| Page | What it is | Source |
+| --- | --- | --- |
+| **[KG Guide](https://keyboardmonkey.github.io/vibe-artifacts/kg-guide/)** | Für die Eltern: Kindergeld (child benefit) guide for non-EU parents | [`kg-guide`](./kg-guide) |
+| **[Vorfahrt](https://keyboardmonkey.github.io/vibe-artifacts/vorfahrt/)** | Right of way: understanding driving priority in Germany | [`vorfahrt`](./vorfahrt) |
+| **[Baby Eyesight Simulator](https://babyvision.bukhari.dev/)** | Stages of visual development in babies | [`babyvision`](https://github.com/KeyboardMonkey/babyvision) |
+| **[Formula milk chart (Urdu)](https://keyboardmonkey.github.io/vibe-artifacts/formula-milk-urdu/)** 🆕 | ننھے شہزادے کا دودھ چارٹ: daily and weekly amounts, bottle prep and Pakistan-specific precautions for a newborn boy | [`formula-milk-urdu`](./formula-milk-urdu) |
 
-See [SECURITY.md](./SECURITY.md) before reusing anything here.
+<a id="finance"></a>
+
+### 💶 Finance <sup>2</sup>
+
+| Page | What it is | Source |
+| --- | --- | --- |
+| **[IBKR BOX](https://keyboardmonkey.github.io/vibe-artifacts/box-money/)** | Short Euro box spread calculator. Free money hack, don't tell anyone! | [`box-money`](./box-money) |
+| **[IBKR SYEP](https://keyboardmonkey.github.io/vibe-artifacts/ibkr-syep/syep-explainer.html)** | Stock Yield Enhancement Program: how the money actually moves | [`ibkr-syep`](./ibkr-syep) |
+
+<a id="other"></a>
+
+### 🧰 Other <sup>3</sup>
+
+| Page | What it is | Source |
+| --- | --- | --- |
+| **[Waqf Qurbani](https://waqf-qurbani.urdu.cc/)** | Fiqh analysis of waqf qurbani, in Urdu. Earlier drafts: [v3](https://keyboardmonkey.github.io/vibe-artifacts/waqf-qurbani/waqf-qurbani-fiqh-urdu-v3.html) (same as the live site), [v2](https://keyboardmonkey.github.io/vibe-artifacts/waqf-qurbani/waqf-qurbani-fiqh-urdu-v2.html) | [`waqf-qurbani`](./waqf-qurbani) |
+| **[Homelab LHR](https://keyboardmonkey.github.io/vibe-artifacts/homelab-lhr/)** | High-redundancy network architecture for a three-storey house in Lahore | [`homelab-lhr`](./homelab-lhr) |
+| **[GitHub Markdown cheat sheet](https://keyboardmonkey.github.io/vibe-artifacts/gfm/github-markdown-cheatsheet.html)** | GitHub-flavoured Markdown on one page | [`gfm`](./gfm) |
+
+<a id="graduated"></a>
+
+### 🎓 Graduated to their own repos
+
+| App | What it is | Live |
+| --- | --- | --- |
+| **[Nuqta](https://github.com/KeyboardMonkey/nuqta)** | Roman Urdu to Urdu script keyboard that works offline | [urdu.cc](https://urdu.cc/) |
+
+## 🔁 How a page ships
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/readme/flow-dark.svg">
+    <img alt="Idea, prompt and iterate, one index.html, pull request, GitHub Pages and Cloudflare, Live Apps index" src="./assets/readme/flow-light.svg" width="100%">
+  </picture>
+</p>
+
+<details>
+<summary><b>House rules for every page</b></summary>
+<ul>
+  <li><b>One folder, one page.</b> An <code>index.html</code> (or a named <code>.html</code>) plus a short <code>README.md</code>.</li>
+  <li><b>Self-contained.</b> Markup, styles and script live in the one file. No bundler, no framework, no build step.</li>
+  <li><b>Nothing phones home.</b> No analytics or trackers. Web fonts are the only outside request on most pages.</li>
+  <li><b>Readable everywhere.</b> Phone-friendly layouts, and a light and dark toggle on newer pages.</li>
+  <li><b>Sourced.</b> Pages that state facts link the sources they came from.</li>
+</ul>
+</details>
+
+<details>
+<summary><b>Run any page locally</b></summary>
+<p>Download the folder and open the <code>.html</code> file in a browser. That is the whole setup. To serve the full repo the way GitHub Pages does:</p>
+<pre><code>git clone https://github.com/KeyboardMonkey/vibe-artifacts
+cd vibe-artifacts
+python3 -m http.server 8000   # then open http://localhost:8000</code></pre>
+</details>
+
+---
+
+<p align="center">
+  <sub>Built for learning, friends and family. Non-commercial and experimental: read <a href="./SECURITY.md">SECURITY.md</a> before reusing anything here.</sub>
+</p>
