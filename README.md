@@ -34,10 +34,10 @@
 <table>
   <tr>
     <td width="44%" valign="top">
-      <a href="https://keyboardmonkey.github.io/vibe-artifacts/formula-milk-urdu/">
+      <a href="https://keyboardmonkey.github.io/vibe-artifacts/newborn-care/">
         <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="./assets/readme/formula-milk-urdu-dark.png">
-          <img alt="Preview of Newborn Care · نوزائیدہ کی خوراک" src="./assets/readme/formula-milk-urdu-light.png" width="100%">
+          <source media="(prefers-color-scheme: dark)" srcset="./assets/readme/newborn-care-dark.png">
+          <img alt="Preview of Newborn Care · نوزائیدہ کی خوراک" src="./assets/readme/newborn-care-light.png" width="100%">
         </picture>
       </a>
     </td>
@@ -51,7 +51,7 @@
         <li>🇵🇰 Pakistan-specific: ghutti and honey, load-shedding, summer heat</li>
         <li>🌗 Light and dark mode, right-to-left, phone-friendly</li>
       </ul>
-      <p><a href="https://keyboardmonkey.github.io/vibe-artifacts/formula-milk-urdu/"><b>Open Newborn Care ↗</b></a> &nbsp;·&nbsp; <a href="./formula-milk-urdu">source and sources</a></p>
+      <p><a href="https://keyboardmonkey.github.io/vibe-artifacts/newborn-care/"><b>Open Newborn Care ↗</b></a> &nbsp;·&nbsp; <a href="./newborn-care">source and sources</a></p>
     </td>
   </tr>
 </table>
@@ -92,7 +92,7 @@
 | **[KG Guide](https://keyboardmonkey.github.io/vibe-artifacts/kg-guide/)** | Für die Eltern: Kindergeld (child benefit) guide for non-EU parents | [`kg-guide`](./kg-guide) |
 | **[Vorfahrt](https://keyboardmonkey.github.io/vibe-artifacts/vorfahrt/)** | Right of way: understanding driving priority in Germany | [`vorfahrt`](./vorfahrt) |
 | **[Baby Eyesight Simulator](https://babyvision.bukhari.dev/)** | Stages of visual development in babies | [`babyvision`](https://github.com/KeyboardMonkey/babyvision) |
-| **[Newborn Care · نوزائیدہ کی خوراک](https://keyboardmonkey.github.io/vibe-artifacts/formula-milk-urdu/)** 🆕 | Formula milk guide in Urdu: daily and weekly amounts, bottle prep and Pakistan-specific precautions for a newborn boy | [`formula-milk-urdu`](./formula-milk-urdu) |
+| **[Newborn Care · نوزائیدہ کی خوراک](https://keyboardmonkey.github.io/vibe-artifacts/newborn-care/)** 🆕 | Formula milk guide in Urdu: daily and weekly amounts, bottle prep and Pakistan-specific precautions for a newborn boy | [`newborn-care`](./newborn-care) |
 
 <a id="finance"></a>
 
