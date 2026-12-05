@@ -1,6 +1,6 @@
 # Newborn Care · نوزائیدہ کی خوراک
 
-**Live:** [keyboardmonkey.github.io/vibe-artifacts/formula-milk-urdu](https://keyboardmonkey.github.io/vibe-artifacts/formula-milk-urdu/)
+**Live:** [keyboardmonkey.github.io/vibe-artifacts/newborn-care](https://keyboardmonkey.github.io/vibe-artifacts/newborn-care/)
 
 A one-page Urdu infographic for new parents in Pakistan who are formula-feeding a newborn boy: how much milk, how often, how to make a bottle safely, and which local habits to avoid. Right-to-left, Nastaliq type, Ajrak-style border, light and dark mode, readable on a phone.
 
