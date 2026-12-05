@@ -1,4 +1,4 @@
-# ننھے شہزادے کا دودھ چارٹ · Formula milk chart (Urdu)
+# Newborn Care · نوزائیدہ کی خوراک
 
 **Live:** [keyboardmonkey.github.io/vibe-artifacts/formula-milk-urdu](https://keyboardmonkey.github.io/vibe-artifacts/formula-milk-urdu/)
 
