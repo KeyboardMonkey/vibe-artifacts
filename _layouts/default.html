@@ -294,7 +294,7 @@ a.t:focus-visible { outline: 0; }
   font: 700 9.5px/1 var(--mono); letter-spacing: .1em; text-transform: uppercase;
 }
 .tag.new { background: var(--accent); color: #fff; }
-.tag.retired { border: 1px solid var(--line); color: var(--faint); padding: 2px 5px; }
+.tag.retired, .tag.private { border: 1px solid var(--line); color: var(--faint); padding: 2px 5px; }
 .row.is-retired .t { color: var(--faint); font-weight: 500; text-decoration: line-through; }
 .shelf mark { background: var(--mark); color: inherit; border-radius: 3px; padding: 0 1px; margin: 0 -1px; }
 .empty { padding: 58px 20px 62px; text-align: center; color: var(--muted); font-size: 13.5px; }
@@ -446,14 +446,15 @@ a.t:focus-visible { outline: 0; }
     var link = head.querySelector('a[href]');
     var headText = head.textContent;
     var srcCell = tds[wide ? 2 : 1];
-    var retired = !link || !!head.querySelector('s, del, strike');
+    var retired = !!head.querySelector('s, del, strike');
+    var isPrivate = !srcCell.querySelector('a') && /private/i.test(srcCell.textContent);
     var r = {
       title: (link ? link.textContent : headText).replace(/\u{1F195}/u, '').trim(),
       href: link ? link.getAttribute('href') : '',
       retired: retired,
       isNew: /\u{1F195}/u.test(headText),
       descHTML: (wide ? tds[1].innerHTML : (sub ? sub.innerHTML : '')).trim(),
-      srcHTML: srcCell.querySelector('a') ? (srcCell.querySelector('sub') || srcCell).innerHTML.trim() : ''
+      srcHTML: srcCell.querySelector('a') ? (srcCell.querySelector('sub') || srcCell).innerHTML.trim() : (isPrivate ? '<span class="tag private">Private</span>' : '')
     };
     var tmp = E('div'); tmp.innerHTML = r.descHTML + ' ' + r.srcHTML;
     r.hay = fold(r.title + ' ' + tmp.textContent + ' ' + g.name + (retired ? ' retired' : '') + (r.isNew ? ' new' : ''));
@@ -515,7 +516,7 @@ a.t:focus-visible { outline: 0; }
     g.tab = E('button', 'tab'); g.tab.type = 'button'; g.tab.setAttribute('aria-pressed', 'false');
     var d = E('i', 'dot'); d.style.setProperty('--c', g.color);
     g.tabN = E('span', 'n', g.live);
-    g.tab.appendChild(d); g.tab.appendChild(doc.createTextNode(g.name.replace(/ to their own repos$/i, ''))); g.tab.appendChild(g.tabN);
+    g.tab.appendChild(d); g.tab.appendChild(doc.createTextNode(g.name.replace(/^Apps in their own repos$/i, 'Own repos'))); g.tab.appendChild(g.tabN);
     tabs.appendChild(g.tab);
 
     g.el = E('section', 'group'); g.el.style.setProperty('--c', g.color);
@@ -531,7 +532,7 @@ a.t:focus-visible { outline: 0; }
       tc.appendChild(r.t);
       if (r.isNew) tc.appendChild(E('span', 'tag new', 'New'));
       if (r.retired) tc.appendChild(E('span', 'tag retired', 'Retired'));
-      else { var go = E('span', 'go', '↗'); go.setAttribute('aria-hidden', 'true'); tc.appendChild(go); }
+      else if (r.href) { var go = E('span', 'go', '↗'); go.setAttribute('aria-hidden', 'true'); tc.appendChild(go); }
       r.d = E('p', 'd'); r.d.innerHTML = r.descHTML;
       r.s = E('div', 's'); r.s.innerHTML = r.srcHTML;
       r.li.appendChild(tc); r.li.appendChild(r.d); r.li.appendChild(r.s);

@@ -26,7 +26,7 @@
   <a href="#germany-and-family">👪 Germany and family</a> &nbsp;·&nbsp;
   <a href="#finance">💶 Finance</a> &nbsp;·&nbsp;
   <a href="#other">🧰 Other</a> &nbsp;·&nbsp;
-  <a href="#graduated">🎓 Graduated</a> &nbsp;·&nbsp;
+  <a href="#graduated">🎓 Own repos</a> &nbsp;·&nbsp;
   <a href="https://keyboardmonkey.github.io/vibe-artifacts/#search">🔎 Search</a>
 </p>
 
@@ -160,11 +160,55 @@
     <td align="right"><sub><a href="./gfm">gfm</a></sub></td>
   </tr>
   <tr>
-    <th colspan="2" align="left"><a id="graduated"></a>🎓 Graduated to their own repos</th>
+    <th colspan="2" align="left"><a id="graduated"></a>🎓 Apps in their own repos <sup>12</sup></th>
   </tr>
   <tr>
-    <td><a href="https://github.com/KeyboardMonkey/nuqta"><b>Nuqta</b></a><br><sub>Roman Urdu to Urdu script keyboard that works offline</sub></td>
-    <td align="right"><sub><a href="https://urdu.cc/">urdu.cc</a></sub></td>
+    <td><a href="https://urdu.cc/"><b>Nuqta</b></a><br><sub>Roman Urdu to Urdu script keyboard that works offline</sub></td>
+    <td align="right"><sub><a href="https://github.com/KeyboardMonkey/nuqta">nuqta</a></sub></td>
+  </tr>
+  <tr>
+    <td><a href="https://github.com/KeyboardMonkey/chrome-auto-translate"><b>Auto Translate (DE to EN)</b></a><br><sub>Chrome and Brave extension that translates German pages into English automatically, with no clicks or prompts</sub></td>
+    <td align="right"><sub><a href="https://github.com/KeyboardMonkey/chrome-auto-translate">chrome-auto-translate</a></sub></td>
+  </tr>
+  <tr>
+    <td><a href="https://github.com/KeyboardMonkey/claude-ready"><b>Claude Ready</b></a><br><sub>Rules, settings, hooks, skills and MCP servers for setting up Claude Code and other coding agents on a new machine</sub></td>
+    <td align="right"><sub><a href="https://github.com/KeyboardMonkey/claude-ready">claude-ready</a></sub></td>
+  </tr>
+  <tr>
+    <td><a href="https://llm.bukhari.dev/"><b>LLM Explorer</b></a><br><sub>The app behind LLM Fundamentals: an interactive guide to how LLMs work</sub></td>
+    <td align="right"><sub>private</sub></td>
+  </tr>
+  <tr>
+    <td><b>Vorfahrt (app)</b><br><sub>Practise German right-of-way rules through simulated traffic scenarios, for the driving licence theory exam</sub></td>
+    <td align="right"><sub>private</sub></td>
+  </tr>
+  <tr>
+    <td><b>Vorsprache</b><br><sub>Practise just enough A1 German conversation to pass the naturalisation interview</sub></td>
+    <td align="right"><sub>private</sub></td>
+  </tr>
+  <tr>
+    <td><b>Mac Safai</b><br><sub>Native Mac app that finds what deleted apps leave behind, plus a deep clean for caches, logs and crash reports</sub></td>
+    <td align="right"><sub>private</sub></td>
+  </tr>
+  <tr>
+    <td><b>Inbox Agent</b><br><sub>Read-only agent that analyses an Outlook mailbox twice a day and keeps a dashboard of priorities and action items</sub></td>
+    <td align="right"><sub>private</sub></td>
+  </tr>
+  <tr>
+    <td><b>CV Tailor</b><br><sub>Invite-gated web app for tailoring, reviewing and building CVs, with AI and rule-based paths</sub></td>
+    <td align="right"><sub>private</sub></td>
+  </tr>
+  <tr>
+    <td><b>Research Library</b><br><sub>Passcode-gated reading site for research</sub></td>
+    <td align="right"><sub>private</sub></td>
+  </tr>
+  <tr>
+    <td><a href="https://www.mahrukhfatima.com/"><b>mahrukhfatima.com</b></a><br><sub>Personal website, hosted on a Cloudflare Worker</sub></td>
+    <td align="right"><sub>private</sub></td>
+  </tr>
+  <tr>
+    <td><b>VDO</b><br><sub>Personal, self-hosted video downloader: paste a link, get the file</sub></td>
+    <td align="right"><sub>private</sub></td>
   </tr>
 </table>
 
