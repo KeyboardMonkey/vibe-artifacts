@@ -26,7 +26,8 @@
   <a href="#germany-and-family">👪 Germany and family</a> &nbsp;·&nbsp;
   <a href="#finance">💶 Finance</a> &nbsp;·&nbsp;
   <a href="#other">🧰 Other</a> &nbsp;·&nbsp;
-  <a href="#graduated">🎓 Graduated</a>
+  <a href="#graduated">🎓 Graduated</a> &nbsp;·&nbsp;
+  <a href="https://keyboardmonkey.github.io/vibe-artifacts/#search">🔎 Search</a>
 </p>
 
 ## ✨ Latest drop
@@ -58,69 +59,114 @@
 
 ## 🗂️ The shelf
 
-<a id="ai-and-claude"></a>
-
-### 🤖 AI and Claude <sup>8</sup>
-
-| Page | What it is | Source |
-| --- | --- | --- |
-| **[Claude APIs](https://keyboardmonkey.github.io/vibe-artifacts/claude-apis/)** | Enterprise API comparison matrix: Analytics API vs Compliance API for security auditing and governance ([v2](https://keyboardmonkey.github.io/vibe-artifacts/claude-apis/v2.html)) | [`claude-apis`](./claude-apis) |
-| **[Opus vs Sonnet](https://keyboardmonkey.github.io/vibe-artifacts/opus-or-sonnet/)** | Claude plans and models explorer: picking the right model for your use case | [`opus-or-sonnet`](./opus-or-sonnet) |
-| **[Claude Usage](https://keyboardmonkey.github.io/vibe-artifacts/claude-usage/claude-limits-infographic.html)** | The field manual to usage and length limits | [`claude-usage`](./claude-usage) |
-| **[Claude Security](https://keyboardmonkey.github.io/vibe-artifacts/claude-security/)** | Claude Security: operator's field manual | [`claude-security`](./claude-security) |
-| **[LLM Data Risks](https://keyboardmonkey.github.io/vibe-artifacts/llm-data-risks/ai-privacy-retention-guide.html)** | Model training, data retention and other risks across the big three LLMs | [`llm-data-risks`](./llm-data-risks) |
-| **[Claude Cowork Risks](https://keyboardmonkey.github.io/vibe-artifacts/llm-data-risks/anthropic-spyware.html)** | Is Claude Cowork spyware? | [`llm-data-risks`](./llm-data-risks) |
-| **[LLM Fundamentals](https://llm.bukhari.dev/)** | Interactive guide to how LLMs work, hosted on Vercel | [`llm-explorer`](./llm-explorer) |
-| **[Second Brain Architecture](https://keyboardmonkey.github.io/vibe-artifacts/second-brain/second-brain.html)** | Tools atlas for building a second brain for agentic work | [`second-brain`](./second-brain) |
-
-<a id="security"></a>
-
-### 🛡️ Security <sup>2</sup>
-
-| Page | What it is | Source |
-| --- | --- | --- |
-| **[Securing AI for enterprises](https://keyboardmonkey.github.io/vibe-artifacts/securing-ai/)** | Top 10 risks and controls | [`securing-ai`](./securing-ai) |
-| **[Breach Anatomy: Cloudflare ClickFix](https://keyboardmonkey.github.io/vibe-artifacts/cloudflare-clickfix/)** | Detection, threat intel, response, IOCs and threat hunting | [`cloudflare-clickfix`](./cloudflare-clickfix) |
-| ~~Slack @ RDC~~ | Security Slack at RDC. Retired: the page was removed from the repo on 19 Nov 2026 | |
-
-<a id="germany-and-family"></a>
-
-### 👪 Germany and family <sup>4</sup>
-
-| Page | What it is | Source |
-| --- | --- | --- |
-| **[KG Guide](https://keyboardmonkey.github.io/vibe-artifacts/kg-guide/)** | Für die Eltern: Kindergeld (child benefit) guide for non-EU parents | [`kg-guide`](./kg-guide) |
-| **[Vorfahrt](https://keyboardmonkey.github.io/vibe-artifacts/vorfahrt/)** | Right of way: understanding driving priority in Germany | [`vorfahrt`](./vorfahrt) |
-| **[Baby Eyesight Simulator](https://babyvision.bukhari.dev/)** | Stages of visual development in babies | [`babyvision`](https://github.com/KeyboardMonkey/babyvision) |
-| **[Newborn Care · نوزائیدہ کی خوراک](https://keyboardmonkey.github.io/vibe-artifacts/newborn-care/)** | Formula milk guide in Urdu: daily and weekly amounts, bottle prep and Pakistan-specific precautions for a newborn boy | [`newborn-care`](./newborn-care) |
-
-<a id="finance"></a>
-
-### 💶 Finance <sup>3</sup>
-
-| Page | What it is | Source |
-| --- | --- | --- |
-| **[IBKR BOX](https://keyboardmonkey.github.io/vibe-artifacts/box-money/)** | Short Euro box spread calculator. Free money hack, don't tell anyone! | [`box-money`](./box-money) |
-| **[IBKR SYEP](https://keyboardmonkey.github.io/vibe-artifacts/ibkr-syep/syep-explainer.html)** | Stock Yield Enhancement Program: how the money actually moves | [`ibkr-syep`](./ibkr-syep) |
-| **[Black Friday 2026: Germany deal check](https://keyboardmonkey.github.io/vibe-artifacts/black-friday-de/)** 🆕 | 34 tech, training and security deals re-checked for buying from Germany: verified discounts, euro prices, a value ranking and a savings basket | [`black-friday-de`](./black-friday-de) |
-
-<a id="other"></a>
-
-### 🧰 Other <sup>3</sup>
-
-| Page | What it is | Source |
-| --- | --- | --- |
-| **[Waqf Qurbani](https://waqf-qurbani.urdu.cc/)** | Fiqh analysis of waqf qurbani, in Urdu. Earlier drafts: [v3](https://keyboardmonkey.github.io/vibe-artifacts/waqf-qurbani/waqf-qurbani-fiqh-urdu-v3.html) (same as the live site), [v2](https://keyboardmonkey.github.io/vibe-artifacts/waqf-qurbani/waqf-qurbani-fiqh-urdu-v2.html) | [`waqf-qurbani`](./waqf-qurbani) |
-| **[Homelab LHR](https://keyboardmonkey.github.io/vibe-artifacts/homelab-lhr/)** | High-redundancy network architecture for a three-storey house in Lahore | [`homelab-lhr`](./homelab-lhr) |
-| **[GitHub Markdown cheat sheet](https://keyboardmonkey.github.io/vibe-artifacts/gfm/github-markdown-cheatsheet.html)** | GitHub-flavoured Markdown on one page | [`gfm`](./gfm) |
-
-<a id="graduated"></a>
-
-### 🎓 Graduated to their own repos
-
-| App | What it is | Live |
-| --- | --- | --- |
-| **[Nuqta](https://github.com/KeyboardMonkey/nuqta)** | Roman Urdu to Urdu script keyboard that works offline | [urdu.cc](https://urdu.cc/) |
+<table>
+  <tr>
+    <th colspan="2" align="left"><a id="ai-and-claude"></a>&#x1F916; AI and Claude <sup>8</sup></th>
+  </tr>
+  <tr>
+    <td><a href="https://keyboardmonkey.github.io/vibe-artifacts/claude-apis/"><b>Claude APIs</b></a><br><sub>Enterprise API comparison matrix: Analytics API vs Compliance API for security auditing and governance (<a href="https://keyboardmonkey.github.io/vibe-artifacts/claude-apis/v2.html">v2</a>)</sub></td>
+    <td align="right" width="18%"><sub><a href="./claude-apis">claude-apis</a></sub></td>
+  </tr>
+  <tr>
+    <td><a href="https://keyboardmonkey.github.io/vibe-artifacts/opus-or-sonnet/"><b>Opus vs Sonnet</b></a><br><sub>Claude plans and models explorer: picking the right model for your use case</sub></td>
+    <td align="right"><sub><a href="./opus-or-sonnet">opus-or-sonnet</a></sub></td>
+  </tr>
+  <tr>
+    <td><a href="https://keyboardmonkey.github.io/vibe-artifacts/claude-usage/claude-limits-infographic.html"><b>Claude Usage</b></a><br><sub>The field manual to usage and length limits</sub></td>
+    <td align="right"><sub><a href="./claude-usage">claude-usage</a></sub></td>
+  </tr>
+  <tr>
+    <td><a href="https://keyboardmonkey.github.io/vibe-artifacts/claude-security/"><b>Claude Security</b></a><br><sub>Claude Security: operator's field manual</sub></td>
+    <td align="right"><sub><a href="./claude-security">claude-security</a></sub></td>
+  </tr>
+  <tr>
+    <td><a href="https://keyboardmonkey.github.io/vibe-artifacts/llm-data-risks/ai-privacy-retention-guide.html"><b>LLM Data Risks</b></a><br><sub>Model training, data retention and other risks across the big three LLMs</sub></td>
+    <td align="right"><sub><a href="./llm-data-risks">llm-data-risks</a></sub></td>
+  </tr>
+  <tr>
+    <td><a href="https://keyboardmonkey.github.io/vibe-artifacts/llm-data-risks/anthropic-spyware.html"><b>Claude Cowork Risks</b></a><br><sub>Is Claude Cowork spyware?</sub></td>
+    <td align="right"><sub><a href="./llm-data-risks">llm-data-risks</a></sub></td>
+  </tr>
+  <tr>
+    <td><a href="https://llm.bukhari.dev/"><b>LLM Fundamentals</b></a><br><sub>Interactive guide to how LLMs work, hosted on Vercel</sub></td>
+    <td align="right"><sub><a href="./llm-explorer">llm-explorer</a></sub></td>
+  </tr>
+  <tr>
+    <td><a href="https://keyboardmonkey.github.io/vibe-artifacts/second-brain/second-brain.html"><b>Second Brain Architecture</b></a><br><sub>Tools atlas for building a second brain for agentic work</sub></td>
+    <td align="right"><sub><a href="./second-brain">second-brain</a></sub></td>
+  </tr>
+  <tr>
+    <th colspan="2" align="left"><a id="security"></a>🛡️ Security <sup>2</sup></th>
+  </tr>
+  <tr>
+    <td><a href="https://keyboardmonkey.github.io/vibe-artifacts/securing-ai/"><b>Securing AI for enterprises</b></a><br><sub>Top 10 risks and controls</sub></td>
+    <td align="right"><sub><a href="./securing-ai">securing-ai</a></sub></td>
+  </tr>
+  <tr>
+    <td><a href="https://keyboardmonkey.github.io/vibe-artifacts/cloudflare-clickfix/"><b>Breach Anatomy: Cloudflare ClickFix</b></a><br><sub>Detection, threat intel, response, IOCs and threat hunting</sub></td>
+    <td align="right"><sub><a href="./cloudflare-clickfix">cloudflare-clickfix</a></sub></td>
+  </tr>
+  <tr>
+    <td><s>Slack @ RDC</s><br><sub>Security Slack at RDC. Retired: the page was removed from the repo on 19 Nov 2026</sub></td>
+    <td align="right"><sub>retired</sub></td>
+  </tr>
+  <tr>
+    <th colspan="2" align="left"><a id="germany-and-family"></a>👪 Germany and family <sup>4</sup></th>
+  </tr>
+  <tr>
+    <td><a href="https://keyboardmonkey.github.io/vibe-artifacts/kg-guide/"><b>KG Guide</b></a><br><sub>Für die Eltern: Kindergeld (child benefit) guide for non-EU parents</sub></td>
+    <td align="right"><sub><a href="./kg-guide">kg-guide</a></sub></td>
+  </tr>
+  <tr>
+    <td><a href="https://keyboardmonkey.github.io/vibe-artifacts/vorfahrt/"><b>Vorfahrt</b></a><br><sub>Right of way: understanding driving priority in Germany</sub></td>
+    <td align="right"><sub><a href="./vorfahrt">vorfahrt</a></sub></td>
+  </tr>
+  <tr>
+    <td><a href="https://babyvision.bukhari.dev/"><b>Baby Eyesight Simulator</b></a><br><sub>Stages of visual development in babies</sub></td>
+    <td align="right"><sub><a href="https://github.com/KeyboardMonkey/babyvision">babyvision</a></sub></td>
+  </tr>
+  <tr>
+    <td><a href="https://keyboardmonkey.github.io/vibe-artifacts/newborn-care/"><b>Newborn Care · نوزائیدہ کی خوراک</b></a><br><sub>Formula milk guide in Urdu: daily and weekly amounts, bottle prep and Pakistan-specific precautions for a newborn boy</sub></td>
+    <td align="right"><sub><a href="./newborn-care">newborn-care</a></sub></td>
+  </tr>
+  <tr>
+    <th colspan="2" align="left"><a id="finance"></a>💶 Finance <sup>3</sup></th>
+  </tr>
+  <tr>
+    <td><a href="https://keyboardmonkey.github.io/vibe-artifacts/box-money/"><b>IBKR BOX</b></a><br><sub>Short Euro box spread calculator. Free money hack, don't tell anyone!</sub></td>
+    <td align="right"><sub><a href="./box-money">box-money</a></sub></td>
+  </tr>
+  <tr>
+    <td><a href="https://keyboardmonkey.github.io/vibe-artifacts/ibkr-syep/syep-explainer.html"><b>IBKR SYEP</b></a><br><sub>Stock Yield Enhancement Program: how the money actually moves</sub></td>
+    <td align="right"><sub><a href="./ibkr-syep">ibkr-syep</a></sub></td>
+  </tr>
+  <tr>
+    <td><a href="https://keyboardmonkey.github.io/vibe-artifacts/black-friday-de/"><b>Black Friday 2026: Germany deal check</b></a> 🆕<br><sub>34 tech, training and security deals re-checked for buying from Germany: verified discounts, euro prices, a value ranking and a savings basket</sub></td>
+    <td align="right"><sub><a href="./black-friday-de">black-friday-de</a></sub></td>
+  </tr>
+  <tr>
+    <th colspan="2" align="left"><a id="other"></a>🧰 Other <sup>3</sup></th>
+  </tr>
+  <tr>
+    <td><a href="https://waqf-qurbani.urdu.cc/"><b>Waqf Qurbani</b></a><br><sub>Fiqh analysis of waqf qurbani, in Urdu. Earlier drafts: <a href="https://keyboardmonkey.github.io/vibe-artifacts/waqf-qurbani/waqf-qurbani-fiqh-urdu-v3.html">v3</a> (same as the live site), <a href="https://keyboardmonkey.github.io/vibe-artifacts/waqf-qurbani/waqf-qurbani-fiqh-urdu-v2.html">v2</a></sub></td>
+    <td align="right"><sub><a href="./waqf-qurbani">waqf-qurbani</a></sub></td>
+  </tr>
+  <tr>
+    <td><a href="https://keyboardmonkey.github.io/vibe-artifacts/homelab-lhr/"><b>Homelab LHR</b></a><br><sub>High-redundancy network architecture for a three-storey house in Lahore</sub></td>
+    <td align="right"><sub><a href="./homelab-lhr">homelab-lhr</a></sub></td>
+  </tr>
+  <tr>
+    <td><a href="https://keyboardmonkey.github.io/vibe-artifacts/gfm/github-markdown-cheatsheet.html"><b>GitHub Markdown cheat sheet</b></a><br><sub>GitHub-flavoured Markdown on one page</sub></td>
+    <td align="right"><sub><a href="./gfm">gfm</a></sub></td>
+  </tr>
+  <tr>
+    <th colspan="2" align="left"><a id="graduated"></a>🎓 Graduated to their own repos</th>
+  </tr>
+  <tr>
+    <td><a href="https://github.com/KeyboardMonkey/nuqta"><b>Nuqta</b></a><br><sub>Roman Urdu to Urdu script keyboard that works offline</sub></td>
+    <td align="right"><sub><a href="https://urdu.cc/">urdu.cc</a></sub></td>
+  </tr>
+</table>
 
 ## 🔁 How a page ships
 
