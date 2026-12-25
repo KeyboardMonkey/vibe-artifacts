@@ -35,24 +35,24 @@
 <table>
   <tr>
     <td width="44%" valign="top">
-      <a href="https://keyboardmonkey.github.io/vibe-artifacts/black-friday-de/">
+      <a href="https://github.com/KeyboardMonkey/vibe-artifacts/tree/main/snapkeys">
         <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="./assets/readme/black-friday-de-dark.png">
-          <img alt="Preview of Black Friday 2026: the Germany deal check" src="./assets/readme/black-friday-de-light.png" width="100%">
+          <source media="(prefers-color-scheme: dark)" srcset="./assets/readme/snapkeys-dark.png">
+          <img alt="Illustration of SnapKeys: Left Alt, Left Shift and 4, with a selection being dragged on a dimmed desktop" src="./assets/readme/snapkeys-light.png" width="100%">
         </picture>
       </a>
     </td>
     <td valign="top">
-      <h3>Black Friday 2026: the Germany deal check</h3>
-      <p><b>A 34-deal tracker, re-checked for buying from Germany.</b> Which deals held up in 2026, what they cost in euros, and which to skip.</p>
+      <h3>SnapKeys: macOS screenshot keys for Windows</h3>
+      <p><b>A 22 KB tray app with two global hotkeys.</b> Press the keys in any app and the screenshot is saved, named by date and time.</p>
       <ul>
-        <li>🏷️ Price stickers that cross out the tracker's wrong discounts</li>
-        <li>🎚️ Value sliders that re-rank the shortlist as you drag</li>
-        <li>🧺 A basket that adds up the total and your savings</li>
-        <li>🔎 All 34 deals: search, filter, sort, sources</li>
-        <li>🌗 Light and dark mode, phone-friendly</li>
+        <li>🖥️ Left Alt + Left Shift + 3 captures the full screen</li>
+        <li>✂️ Left Alt + Left Shift + 4 lets you drag a selection</li>
+        <li>📁 Saves PNGs straight to Pictures\Screenshots</li>
+        <li>🪟 Handles several monitors: separate files or one image</li>
+        <li>🔌 Works offline, with nothing else to install</li>
       </ul>
-      <p><a href="https://keyboardmonkey.github.io/vibe-artifacts/black-friday-de/"><b>Open the deal check ↗</b></a> &nbsp;·&nbsp; <a href="./black-friday-de">source and sources</a></p>
+      <p><a href="https://github.com/KeyboardMonkey/vibe-artifacts/raw/main/snapkeys/SnapKeys.exe"><b>Download SnapKeys.exe ↓</b></a> &nbsp;·&nbsp; <a href="./snapkeys">source and setup</a></p>
     </td>
   </tr>
 </table>
@@ -141,11 +141,11 @@
     <td align="right"><sub><a href="./ibkr-syep">ibkr-syep</a></sub></td>
   </tr>
   <tr>
-    <td><a href="https://keyboardmonkey.github.io/vibe-artifacts/black-friday-de/"><b>Black Friday 2026: Germany deal check</b></a> 🆕<br><sub>34 tech, training and security deals re-checked for buying from Germany: verified discounts, euro prices, a value ranking and a savings basket</sub></td>
+    <td><a href="https://keyboardmonkey.github.io/vibe-artifacts/black-friday-de/"><b>Black Friday 2026: Germany deal check</b></a><br><sub>34 tech, training and security deals re-checked for buying from Germany: verified discounts, euro prices, a value ranking and a savings basket</sub></td>
     <td align="right"><sub><a href="./black-friday-de">black-friday-de</a></sub></td>
   </tr>
   <tr>
-    <th colspan="2" align="left"><a id="other"></a>🧰 Other <sup>3</sup></th>
+    <th colspan="2" align="left"><a id="other"></a>🧰 Other <sup>4</sup></th>
   </tr>
   <tr>
     <td><a href="https://waqf-qurbani.urdu.cc/"><b>Waqf Qurbani</b></a><br><sub>Fiqh analysis of waqf qurbani, in Urdu. Earlier drafts: <a href="https://keyboardmonkey.github.io/vibe-artifacts/waqf-qurbani/waqf-qurbani-fiqh-urdu-v3.html">v3</a> (same as the live site), <a href="https://keyboardmonkey.github.io/vibe-artifacts/waqf-qurbani/waqf-qurbani-fiqh-urdu-v2.html">v2</a></sub></td>
@@ -158,6 +158,10 @@
   <tr>
     <td><a href="https://keyboardmonkey.github.io/vibe-artifacts/gfm/github-markdown-cheatsheet.html"><b>GitHub Markdown cheat sheet</b></a><br><sub>GitHub-flavoured Markdown on one page</sub></td>
     <td align="right"><sub><a href="./gfm">gfm</a></sub></td>
+  </tr>
+  <tr>
+    <td><a href="https://github.com/KeyboardMonkey/vibe-artifacts/tree/main/snapkeys"><b>SnapKeys</b></a> 🆕<br><sub>Windows app with macOS-style screenshot hotkeys: full screen or a dragged selection, saved to Pictures by date and time (<a href="https://github.com/KeyboardMonkey/vibe-artifacts/raw/main/snapkeys/SnapKeys.exe">download</a>)</sub></td>
+    <td align="right"><sub><a href="./snapkeys">snapkeys</a></sub></td>
   </tr>
   <tr>
     <th colspan="2" align="left"><a id="graduated"></a>🎓 Apps in their own repos <sup>12</sup></th>
