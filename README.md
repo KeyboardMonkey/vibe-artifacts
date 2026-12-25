@@ -164,7 +164,7 @@
     <td align="right"><sub><a href="./snapkeys">snapkeys</a></sub></td>
   </tr>
   <tr>
-    <th colspan="2" align="left"><a id="graduated"></a>🎓 Apps in their own repos <sup>12</sup></th>
+    <th colspan="2" align="left"><a id="graduated"></a>🎓 Apps in their own repos <sup>14</sup></th>
   </tr>
   <tr>
     <td><a href="https://urdu.cc/"><b>Nuqta</b></a><br><sub>Roman Urdu to Urdu script keyboard that works offline</sub></td>
@@ -173,6 +173,10 @@
   <tr>
     <td><a href="https://github.com/KeyboardMonkey/chrome-auto-translate"><b>Auto Translate (DE to EN)</b></a><br><sub>Chrome and Brave extension that translates German pages into English automatically, with no clicks or prompts</sub></td>
     <td align="right"><sub><a href="https://github.com/KeyboardMonkey/chrome-auto-translate">chrome-auto-translate</a></sub></td>
+  </tr>
+  <tr>
+    <td><a href="https://github.com/KeyboardMonkey/chrome-ocr"><b>Screen OCR Snip</b></a><br><sub>Chrome and Brave extension that copies the text from any region you drag over, including text inside images and video. Runs offline on your device</sub></td>
+    <td align="right"><sub><a href="https://github.com/KeyboardMonkey/chrome-ocr">chrome-ocr</a></sub></td>
   </tr>
   <tr>
     <td><a href="https://github.com/KeyboardMonkey/claude-ready"><b>Claude Ready</b></a><br><sub>Rules, settings, hooks, skills and MCP servers for setting up Claude Code and other coding agents on a new machine</sub></td>
@@ -192,6 +196,10 @@
   </tr>
   <tr>
     <td><b>Mac Safai</b><br><sub>Native Mac app that finds what deleted apps leave behind, plus a deep clean for caches, logs and crash reports</sub></td>
+    <td align="right"><sub>private</sub></td>
+  </tr>
+  <tr>
+    <td><b>Wincy</b><br><sub>Clipboard manager for Windows that does one job: keep your copy history at hand</sub></td>
     <td align="right"><sub>private</sub></td>
   </tr>
   <tr>
