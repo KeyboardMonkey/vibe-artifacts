@@ -7,7 +7,7 @@ One page that compares new BYD plug-in hybrids (Atto 2 DM-i and Seal U DM-i, fiv
 ## What is on the page
 
 1. **Shortlist:** six E-Class saloons next to the two BYDs, with seller rating, last service, service history, accidents, repairs, battery health, battery warranty, next service, tyres, owners, seller, warranty and upcoming costs.
-2. **All 25 matching saloons:** filter by the narrow search (2022 or newer, up to 33,000 euros), fuel, seller rating, heated steering wheel, battery reading, warranty, accident status, last service, owners or private seller. Sort by price, distance, age or battery. Tap a car for its details.
+2. **All 38 matching saloons:** filter by battery cover, fuel, seller rating, heated steering wheel, battery reading, warranty, accident status, last service, owners or private seller. Sort by price, distance, age or battery. Tap a car for its details.
 3. **Message to the seller:** eleven questions in German, ready to copy.
 4. **Comfort scores**, out of 5.
 5. **Yearly cost:** set your distance, charging and no-claims class.
@@ -20,11 +20,11 @@ Open the page, or download `index.html` and open it in a browser. There is nothi
 
 ## How the numbers were worked out
 
-- Search on 26 December 2026: E 300 e and E 300 de saloons, estates left out, first registered from 2021 to 2023, up to 35,000 euros, up to 80,000 km, all of Germany, not listed as damaged.
-- Sites: AutoScout24 (25 saloon ads), Mercedes-Benz used cars (9 saloons), Autohero (76 pages) and Kleinanzeigen (866 ads). Repeats of the same car were merged by distance and registration month. Cars wrongly tagged as plug-in hybrids were removed. Body shape was checked in the photos.
+- Search on 26 December 2026: E 300 e and E 300 de saloons, estates left out, first registered from 2019 to 2023, up to 35,000 euros, up to 80,000 km, all of Germany, not listed as damaged.
+- Sites: AutoScout24 (43 saloon ads), Mercedes-Benz used cars (10 saloons), Autohero (76 pages) and Kleinanzeigen (866 ads). Repeats of the same car were merged by distance and registration month. Cars wrongly tagged as plug-in hybrids were removed. Body shape was checked in the photos.
 - Sellers rated below 4 out of 5 on AutoScout24 were left out. Kleinanzeigen private sellers had to be rated "OK" or "TOP" and active for at least two years. Where no rating was found, the page says so.
 - What the ad says and what follows from the model are shown apart. "Ask the seller" means the ad is silent.
-- Battery cover is 6 years or 100,000 km from first registration, down to 70% (ADAC data for the 2020 to 2023 saloon).
+- Battery cover is 6 years or 100,000 km from first registration, down to 70% (ADAC data for the 2020 to 2023 saloon). For cars from 2019 and 2020 it has ended or ends in December 2026, and the page marks them.
 - Insurance is an estimate for Vollkasko (fully comprehensive cover) in Berlin, scaled with HUK24's published no-claims rates.
 - Comfort scores are a judgement built from ADAC grades and road tests.
 
