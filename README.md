@@ -38,17 +38,17 @@
       <a href="https://keyboardmonkey.github.io/vibe-artifacts/car-comparison/">
         <picture>
           <source media="(prefers-color-scheme: dark)" srcset="./assets/readme/car-comparison-dark.png">
-          <img alt="Plug-in hybrid comparison: scale drawings of the BYD Atto 2, BYD Seal U and Mercedes C 300 e estate" src="./assets/readme/car-comparison-light.png" width="100%">
+          <img alt="Plug-in hybrid comparison: scale drawings of the BYD Atto 2, BYD Seal U and Mercedes E-Class estate" src="./assets/readme/car-comparison-light.png" width="100%">
         </picture>
       </a>
     </td>
     <td valign="top">
-      <h3>Plug-in hybrids: new BYD or used Mercedes?</h3>
-      <p><b>Eight cars side by side, checked against real German ads.</b> The used C 300 e comes out cheapest to own, if you can live with a small boot.</p>
+      <h3>Plug-in hybrids: new BYD or used E-Class?</h3>
+      <p><b>Every used E 300 e and E 300 de I could find up to €33,000, next to the new BYDs.</b> The E-Class costs about as much per year as a new Atto 2.</p>
       <ul>
-        <li>🔎 Ten real ads picked from 114, with battery cover dates</li>
-        <li>💶 Yearly cost that adjusts to your distance and charging</li>
-        <li>🛋️ Comfort scores for ride, seats, noise and screens</li>
+        <li>🔎 95 real cars with service, accident, battery and warranty details</li>
+        <li>💶 Yearly cost that adjusts to distance, charging and no-claims class</li>
+        <li>💬 A ready German message with the questions to ask the seller</li>
         <li>🔧 Service intervals, recalls and known faults</li>
         <li>📋 Full specs by trim, with a differences-only view</li>
       </ul>
@@ -130,7 +130,7 @@
     <td align="right"><sub><a href="./newborn-care">newborn-care</a></sub></td>
   </tr>
   <tr>
-    <td><a href="https://keyboardmonkey.github.io/vibe-artifacts/car-comparison/"><b>Plug-in hybrid comparison</b></a> 🆕<br><sub>BYD Atto 2 and Seal U against used Mercedes C 300 e and E 300 e: ten real German ads, specs, comfort scores, service intervals and yearly cost</sub></td>
+    <td><a href="https://keyboardmonkey.github.io/vibe-artifacts/car-comparison/"><b>Plug-in hybrid comparison</b></a> 🆕<br><sub>BYD Atto 2 and Seal U against the used Mercedes E 300 e and E 300 de: 95 real German ads, specs, insurance, service intervals and yearly cost</sub></td>
     <td align="right"><sub><a href="./car-comparison">car-comparison</a></sub></td>
   </tr>
   <tr>
