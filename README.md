@@ -9,7 +9,7 @@
 
 <p align="center">
   <a href="https://keyboardmonkey.github.io/vibe-artifacts/"><img alt="Live on GitHub Pages" src="https://img.shields.io/badge/live-GitHub%20Pages-1f6feb?style=for-the-badge&amp;logo=github&amp;logoColor=white"></a>
-  <img alt="20 pages" src="https://img.shields.io/badge/pages-20-A3242B?style=for-the-badge">
+  <img alt="21 pages" src="https://img.shields.io/badge/pages-21-A3242B?style=for-the-badge">
   <img alt="Build step: none" src="https://img.shields.io/badge/build%20step-none-2E9E63?style=for-the-badge">
   <img alt="Languages: English, Urdu, German" src="https://img.shields.io/badge/languages-EN%20%C2%B7%20UR%20%C2%B7%20DE-7C66DC?style=for-the-badge">
   <a href="https://github.com/KeyboardMonkey/vibe-artifacts/commits/main"><img alt="Last commit" src="https://img.shields.io/github/last-commit/KeyboardMonkey/vibe-artifacts?style=for-the-badge&amp;color=E59A12"></a>
@@ -35,24 +35,24 @@
 <table>
   <tr>
     <td width="44%" valign="top">
-      <a href="https://github.com/KeyboardMonkey/vibe-artifacts/tree/main/snapkeys">
+      <a href="https://keyboardmonkey.github.io/vibe-artifacts/car-comparison/">
         <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="./assets/readme/snapkeys-dark.png">
-          <img alt="Illustration of SnapKeys: Left Alt, Left Shift and 4, with a selection being dragged on a dimmed desktop" src="./assets/readme/snapkeys-light.png" width="100%">
+          <source media="(prefers-color-scheme: dark)" srcset="./assets/readme/car-comparison-dark.png">
+          <img alt="Plug-in hybrid comparison: scale drawings of the BYD Atto 2, BYD Seal U and Mercedes C 300 e estate" src="./assets/readme/car-comparison-light.png" width="100%">
         </picture>
       </a>
     </td>
     <td valign="top">
-      <h3>SnapKeys: macOS screenshot keys for Windows</h3>
-      <p><b>A 22 KB tray app with two global hotkeys.</b> Press the keys in any app and the screenshot is saved, named by date and time.</p>
+      <h3>Plug-in hybrids: new BYD or used Mercedes?</h3>
+      <p><b>Eight cars side by side, checked against real German ads.</b> The used C 300 e comes out cheapest to own, if you can live with a small boot.</p>
       <ul>
-        <li>🖥️ Left Alt + Left Shift + 3 captures the full screen</li>
-        <li>✂️ Left Alt + Left Shift + 4 lets you drag a selection</li>
-        <li>📁 Saves PNGs straight to Pictures\Screenshots</li>
-        <li>🪟 Handles several monitors: separate files or one image</li>
-        <li>🔌 Works offline, with nothing else to install</li>
+        <li>🔎 Ten real ads picked from 114, with battery cover dates</li>
+        <li>💶 Yearly cost that adjusts to your distance and charging</li>
+        <li>🛋️ Comfort scores for ride, seats, noise and screens</li>
+        <li>🔧 Service intervals, recalls and known faults</li>
+        <li>📋 Full specs by trim, with a differences-only view</li>
       </ul>
-      <p><a href="https://github.com/KeyboardMonkey/vibe-artifacts/raw/main/snapkeys/SnapKeys.exe"><b>Download SnapKeys.exe ↓</b></a> &nbsp;·&nbsp; <a href="./snapkeys">source and setup</a></p>
+      <p><a href="https://keyboardmonkey.github.io/vibe-artifacts/car-comparison/"><b>Open the comparison →</b></a> &nbsp;·&nbsp; <a href="./car-comparison">notes and sources</a></p>
     </td>
   </tr>
 </table>
@@ -111,7 +111,7 @@
     <td align="right"><sub>retired</sub></td>
   </tr>
   <tr>
-    <th colspan="2" align="left"><a id="germany-and-family"></a>👪 Germany and family <sup>4</sup></th>
+    <th colspan="2" align="left"><a id="germany-and-family"></a>👪 Germany and family <sup>5</sup></th>
   </tr>
   <tr>
     <td><a href="https://keyboardmonkey.github.io/vibe-artifacts/kg-guide/"><b>KG Guide</b></a><br><sub>Für die Eltern: Kindergeld (child benefit) guide for non-EU parents</sub></td>
@@ -128,6 +128,10 @@
   <tr>
     <td><a href="https://keyboardmonkey.github.io/vibe-artifacts/newborn-care/"><b>Newborn Care · نوزائیدہ کی خوراک</b></a><br><sub>Formula milk guide in Urdu: daily and weekly amounts, bottle prep and Pakistan-specific precautions for a newborn boy</sub></td>
     <td align="right"><sub><a href="./newborn-care">newborn-care</a></sub></td>
+  </tr>
+  <tr>
+    <td><a href="https://keyboardmonkey.github.io/vibe-artifacts/car-comparison/"><b>Plug-in hybrid comparison</b></a> 🆕<br><sub>BYD Atto 2 and Seal U against used Mercedes C 300 e and E 300 e: ten real German ads, specs, comfort scores, service intervals and yearly cost</sub></td>
+    <td align="right"><sub><a href="./car-comparison">car-comparison</a></sub></td>
   </tr>
   <tr>
     <th colspan="2" align="left"><a id="finance"></a>💶 Finance <sup>3</sup></th>
@@ -160,7 +164,7 @@
     <td align="right"><sub><a href="./gfm">gfm</a></sub></td>
   </tr>
   <tr>
-    <td><a href="https://github.com/KeyboardMonkey/vibe-artifacts/tree/main/snapkeys"><b>SnapKeys</b></a> 🆕<br><sub>Windows app with macOS-style screenshot hotkeys: full screen or a dragged selection, saved to Pictures by date and time (<a href="https://github.com/KeyboardMonkey/vibe-artifacts/raw/main/snapkeys/SnapKeys.exe">download</a>)</sub></td>
+    <td><a href="https://github.com/KeyboardMonkey/vibe-artifacts/tree/main/snapkeys"><b>SnapKeys</b></a><br><sub>Windows app with macOS-style screenshot hotkeys: full screen or a dragged selection, saved to Pictures by date and time (<a href="https://github.com/KeyboardMonkey/vibe-artifacts/raw/main/snapkeys/SnapKeys.exe">download</a>)</sub></td>
     <td align="right"><sub><a href="./snapkeys">snapkeys</a></sub></td>
   </tr>
   <tr>
