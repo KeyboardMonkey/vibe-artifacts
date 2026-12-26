@@ -38,15 +38,15 @@
       <a href="https://keyboardmonkey.github.io/vibe-artifacts/car-comparison/">
         <picture>
           <source media="(prefers-color-scheme: dark)" srcset="./assets/readme/car-comparison-dark.png">
-          <img alt="Plug-in hybrid comparison: scale drawings of the BYD Atto 2, BYD Seal U and Mercedes E-Class estate" src="./assets/readme/car-comparison-light.png" width="100%">
+          <img alt="Plug-in hybrid comparison: scale drawings of the BYD Atto 2, BYD Seal U and Mercedes E-Class saloon" src="./assets/readme/car-comparison-light.png" width="100%">
         </picture>
       </a>
     </td>
     <td valign="top">
       <h3>Plug-in hybrids: new BYD or used E-Class?</h3>
-      <p><b>Every used E 300 e and E 300 de I could find up to €33,000, next to the new BYDs.</b> The E-Class costs about as much per year as a new Atto 2.</p>
+      <p><b>Every used E 300 e and E 300 de saloon I could find up to €35,000, next to the new BYDs.</b> The E-Class costs about as much per year as a new Atto 2.</p>
       <ul>
-        <li>🔎 95 real cars with service, accident, battery and warranty details</li>
+        <li>🔎 25 real cars with service, accident, battery, warranty and seller details</li>
         <li>💶 Yearly cost that adjusts to distance, charging and no-claims class</li>
         <li>💬 A ready German message with the questions to ask the seller</li>
         <li>🔧 Service intervals, recalls and known faults</li>
@@ -130,7 +130,7 @@
     <td align="right"><sub><a href="./newborn-care">newborn-care</a></sub></td>
   </tr>
   <tr>
-    <td><a href="https://keyboardmonkey.github.io/vibe-artifacts/car-comparison/"><b>Plug-in hybrid comparison</b></a> 🆕<br><sub>BYD Atto 2 and Seal U against the used Mercedes E 300 e and E 300 de: 95 real German ads, specs, insurance, service intervals and yearly cost</sub></td>
+    <td><a href="https://keyboardmonkey.github.io/vibe-artifacts/car-comparison/"><b>Plug-in hybrid comparison</b></a> 🆕<br><sub>BYD Atto 2 and Seal U against used Mercedes E 300 e and E 300 de saloons: 25 real German ads, specs, insurance, service intervals and yearly cost</sub></td>
     <td align="right"><sub><a href="./car-comparison">car-comparison</a></sub></td>
   </tr>
   <tr>

@@ -2,12 +2,12 @@
 
 **Live:** [keyboardmonkey.github.io/vibe-artifacts/car-comparison](https://keyboardmonkey.github.io/vibe-artifacts/car-comparison/)
 
-One page that compares new BYD plug-in hybrids (Atto 2 DM-i and Seal U DM-i, five trims) with the used Mercedes E-Class plug-in hybrids on sale in Germany: E 300 e (petrol) and E 300 de (diesel).
+One page that compares new BYD plug-in hybrids (Atto 2 DM-i and Seal U DM-i, five trims) with the used Mercedes E-Class plug-in saloons on sale in Germany: E 300 e (petrol) and E 300 de (diesel).
 
 ## What is on the page
 
-1. **Shortlist:** six E-Class ads next to the two BYDs, with last service, service history, accidents, repairs, battery health, battery warranty, next service, tyres, owners, seller, warranty and upcoming costs.
-2. **All 95 matching ads:** filter by fuel, heated steering wheel, battery reading, warranty, accident status, last service, owners or private seller. Sort by price, distance, age or battery. Tap a car for its details.
+1. **Shortlist:** six E-Class saloons next to the two BYDs, with seller rating, last service, service history, accidents, repairs, battery health, battery warranty, next service, tyres, owners, seller, warranty and upcoming costs.
+2. **All 25 matching saloons:** filter by the narrow search (2022 or newer, up to 33,000 euros), fuel, seller rating, heated steering wheel, battery reading, warranty, accident status, last service, owners or private seller. Sort by price, distance, age or battery. Tap a car for its details.
 3. **Message to the seller:** eleven questions in German, ready to copy.
 4. **Comfort scores**, out of 5.
 5. **Yearly cost:** set your distance, charging and no-claims class.
@@ -20,8 +20,9 @@ Open the page, or download `index.html` and open it in a browser. There is nothi
 
 ## How the numbers were worked out
 
-- Search on 26 December 2026: E 300 e and E 300 de, first registered in 2022 or 2023, up to 33,000 euros, up to 80,000 km, all of Germany, not listed as damaged.
-- Sites: AutoScout24 (105 ads), Mercedes-Benz used cars (31), Autohero (76 pages) and Kleinanzeigen (866 ads). Repeats of the same car were merged by distance and registration month. Cars wrongly tagged as plug-in hybrids were removed.
+- Search on 26 December 2026: E 300 e and E 300 de saloons, estates left out, first registered from 2021 to 2023, up to 35,000 euros, up to 80,000 km, all of Germany, not listed as damaged.
+- Sites: AutoScout24 (25 saloon ads), Mercedes-Benz used cars (9 saloons), Autohero (76 pages) and Kleinanzeigen (866 ads). Repeats of the same car were merged by distance and registration month. Cars wrongly tagged as plug-in hybrids were removed. Body shape was checked in the photos.
+- Sellers rated below 4 out of 5 on AutoScout24 were left out. Kleinanzeigen private sellers had to be rated "OK" or "TOP" and active for at least two years. Where no rating was found, the page says so.
 - What the ad says and what follows from the model are shown apart. "Ask the seller" means the ad is silent.
 - Battery cover is 6 years or 100,000 km from first registration, down to 70% (ADAC data for the 2020 to 2023 saloon).
 - Insurance is an estimate for Vollkasko (fully comprehensive cover) in Berlin, scaled with HUK24's published no-claims rates.
@@ -30,8 +31,8 @@ Open the page, or download `index.html` and open it in a browser. There is nothi
 ## Known limits
 
 - It is a snapshot. Ads disappear when a car sells, and prices change.
-- mobile.de blocks automated visits, so its ads are missing. The page links to the same search there, untested.
-- AutoScout24 asks automated visitors not to open single ad pages. For diesel cars listed only there, accident status, last service and warranty length are not filled in.
+- mobile.de blocks automated visits, so its ads are missing. The page links to the same search there, untested. Facebook Marketplace is not searched, because Meta forbids automated collection.
+- AutoScout24 asks automated visitors not to open single ad pages. For cars listed only there, accident status, last service and warranty length are not filled in.
 - Costs are estimates for comparing cars. Get real insurance quotes before buying.
 
 All ads sit in one array, `ads`, in `index.html`, with the field order in the comment above it. Running costs are in the array `cost`.
