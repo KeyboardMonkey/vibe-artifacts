@@ -42,7 +42,17 @@ p{margin:0;max-width:68ch}a{color:inherit;text-underline-offset:3px}
 </b></i></button>
 
 <style>
-.hero{background:var(--co);color:var(--onco);padding-top:26px;padding-bottom:0}
+.tabs{background:var(--co);padding:14px max(5vw,16px) 0}.tabs div{max-width:1240px;margin:auto;padding-right:84px;display:flex;gap:8px}
+.tabs button{min-height:44px;padding:0 16px;border:1px solid #ffffff99;border-radius:3px;background:none;color:#fff;font:600 16px "Space Grotesk",Inter,sans-serif;cursor:pointer}
+.tabs button[aria-selected=true]{background:#fff;color:#0b1020;border-color:#fff}.tabs button:focus-visible{outline-color:#fff}
+@media(max-width:420px){.tabs button{padding:0 10px;font-size:15px}}
+[role=tabpanel][hidden]{display:none}
+</style>
+<nav class="tabs" aria-label="Page sections"><div role="tablist"><button type="button" role="tab" id="tab-compare" aria-controls="compare" aria-selected="true">Compare</button><button type="button" role="tab" id="tab-checklist" aria-controls="checklist" aria-selected="false" tabindex="-1">Buying checklist</button></div></nav>
+<div role="tabpanel" id="compare" aria-labelledby="tab-compare">
+
+<style>
+.hero{background:var(--co);color:var(--onco);padding-top:22px;padding-bottom:0}
 .hero h1{font-size:clamp(32px,4.8vw,52px);line-height:1.05;max-width:30ch;padding-right:0}
 .hero .top{padding-right:84px;max-width:none;font-weight:500;margin-bottom:26px}
 .hero .say{margin-top:16px;max-width:64ch}
@@ -166,6 +176,7 @@ ich interessiere mich für Ihren Mercedes E 300 e / E 300 de. Können Sie mir bi
 11. Hat das Fahrzeug eine Lenkradheizung (Code 443)?
 Vielen Dank und freundliche Grüße</pre>
 <button class="more" id="copy" type="button" style="margin:0">Copy the message</button>
+<p style="margin-top:16px"><a id="toCheck" href="#checklist">Open the buying checklist</a> for documents, online checks and questions for BMW and BYD.</p>
 </div></section>
 
 <style>
@@ -359,6 +370,76 @@ Vielen Dank und freundliche Grüße</pre>
 <li><a href="https://news.euroncap.com/safercars/byd-seal-u---euro-ncap-2023-results---5-stars/s/fc9c266f-a1a4-423a-b200-a5009651f5cb">Euro NCAP: Seal U 2023</a></li>
 </ul>
 </div></footer>
+</div>
+
+<style>
+.set{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px 24px;margin-top:24px}
+.set label,.fld{font-weight:500;font-size:15px}.set select,.set input,.fld textarea{display:block;width:100%;min-height:44px;margin-top:6px;padding:8px 10px;font:500 16px Inter,sans-serif;color:var(--ink);background:var(--bg);border:1px solid var(--mark);border-radius:3px}
+.set .wide{grid-column:span 2}.acts{display:flex;flex-wrap:wrap;gap:10px;margin-top:18px}.acts .more{margin:0}
+#finmsg{margin-top:12px;min-height:1.55em}
+.ck{margin-top:26px}.ck h3{padding-bottom:10px;color:var(--mark)}
+.ck article{display:grid;grid-template-columns:minmax(0,1fr) 184px;gap:10px 32px;padding:16px 0;border-top:1px solid var(--line)}
+.ck article p{margin-top:4px}.ck .de{color:var(--soft)}.ck .lim{color:var(--soft)}.ck b{font-weight:600}
+.ck .go{display:inline-block;padding:10px 16px 10px 0;font-weight:600;color:var(--mark)}
+.ck .st{color:var(--warn);font-weight:600;font-size:15px}
+.yn{display:grid;grid-template-columns:1fr 1fr;gap:8px;align-self:start}
+.yn button{min-height:46px;border:1px solid var(--mark);border-radius:3px;background:var(--bg);color:var(--ink);font:500 15px Inter,sans-serif;cursor:pointer}
+.yn button[aria-pressed=true]{background:var(--co);border-color:var(--co);color:#fff}
+.yn button[data-v=no][aria-pressed=true]{background:#b3261e;border-color:#b3261e}
+#res{position:sticky;bottom:0;z-index:3;background:var(--ink);color:var(--bg)}#res .in{padding:12px max(5vw,16px);max-width:none}#res b{font:600 18px/1.3 "Space Grotesk",Inter,sans-serif;display:block}
+#res p{display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;font-size:15px}
+.skip{margin-top:26px;border-left:3px solid var(--warn);padding:2px 0 2px 18px}.skip p{margin-top:6px}
+#tools2 td{min-width:104px}#tools2 .name{min-width:170px}
+@media(max-width:820px){.set{grid-template-columns:1fr 1fr}}
+@media(max-width:640px){.set{grid-template-columns:1fr}.set .wide{grid-column:auto}.ck article{grid-template-columns:1fr}#tools2 .name{width:124px;min-width:0}}
+</style>
+<div role="tabpanel" id="checklist" aria-labelledby="tab-checklist" hidden>
+<section class="band"><div class="in">
+<h2>Get the chassis number first, then check the car online before you travel</h2>
+<p class="lead">The chassis number is called FIN (Fahrzeug-Identifizierungsnummer) in Germany and VIN in English. It has 17 characters. Work through the three steps in order. Everything you enter stays in this browser.</p>
+<div class="set">
+<label class="wide">Car you are checking<select id="cSel"></select></label>
+<label>Name or link of the ad<input id="cName" type="text" autocomplete="off" placeholder="E 300 e, Dortmund"></label>
+<label>Make and model<select id="cMake"><option value="e">Mercedes E-Class</option><option value="x">BMW X1 or X2</option><option value="b">BYD</option><option value="o">Another car</option></select></label>
+<label>Engine<select id="cFuel"><option value="p">Plug-in hybrid</option><option value="g">Petrol</option><option value="d">Diesel</option><option value="v">Electric</option></select></label>
+<label>Seller<select id="cWho"><option value="h">Dealer (Händler)</option><option value="r">Private person</option></select></label>
+<label class="wide">Chassis number (FIN)<input id="cFin" type="text" maxlength="24" autocomplete="off" autocapitalize="characters" spellcheck="false" placeholder="17 characters"></label>
+</div>
+<p id="finmsg" aria-live="polite"></p>
+<div class="acts"><button class="more" id="cNew" type="button">Add another car</button><button class="more" id="cCopy" type="button">Copy results</button></div>
+</div></section>
+
+<section class="band zone"><div class="in">
+<h2>Step 1: Ask the seller, by message</h2>
+<p class="lead">Written answers count for more than a phone call, because you can have them copied into the contract. Start with the essential questions, because a long list often gets no answer. Each button copies a German message with the questions you haven't marked yet.</p>
+<div class="acts"><button class="more" id="cMsg" type="button">Copy essential questions</button><button class="more" id="cMsg2" type="button">Copy important questions</button></div>
+<div class="ck" id="g-ess"></div><div class="ck" id="g-imp"></div>
+</div></section>
+
+<section class="band"><div class="in">
+<h2>Step 2: Check the facts online</h2>
+<p class="lead">Germany has no public register that shows a buyer the accidents, distances or bank loans of a car. Each source below covers one part, so use several.</p>
+<div class="ck" id="g-web"></div>
+<div class="skip"><h3>Skip claritycheck.com</h3><p>It advertises EU chassis numbers, but its page names no German data source. The $4.99 trial turns into $29.99 every 28 days unless you cancel. Several reviewers on Trustpilot say they didn't expect that charge. CARFAX and carVertical sell single reports.</p></div>
+<h3 style="margin-top:36px">What each source can tell you</h3>
+<div class="scroll" style="margin-top:12px" tabindex="0" role="region" aria-label="What each online source shows"><table class="grid" id="tools2"></table></div>
+<p class="note">"Partly" means it shows only what someone reported. An empty report never proves that a car is accident-free or that its distance is right. For a bank loan, the original Teil II and a written release from the bank are what count.</p>
+</div></section>
+
+<section class="band zone"><div class="in">
+<h2>Step 3: Check the documents at the car</h2>
+<p class="lead">Ask for originals. ADAC advises walking away if the chassis numbers differ or if you are shown copies of the registration papers.</p>
+<div class="ck" id="g-doc"></div>
+<label class="fld" style="display:block;margin-top:24px;max-width:76ch">Notes for this car<textarea id="cNote" style="min-height:92px;resize:vertical"></textarea></label>
+</div></section>
+<div id="res" aria-live="polite"><div class="in"><b></b><p></p></div></div>
+
+<section class="band"><div class="in">
+<h2>Limits and sources of this checklist</h2>
+<p class="lead">Looked up on 28 December 2026. The recall list comes from the KBA's own export, whose newest entry is from 10 December 2026. I couldn't run a test lookup on mb.vin, because it refused automated requests. Mercedes' recall page also blocks them, so I know it only from its search listing. I didn't buy a CARFAX or carVertical report. The two BMW decoders aren't run by BMW, and I tested neither with a real car. This is general information and doesn't replace legal advice or an inspection.</p>
+<ul class="src" id="src2"></ul>
+</div></section>
+</div>
 
 <!-- sig:U3llZCBJc2hhcSBCLiB8IGlzaGFxemFmYXIuY29t -->
 <script>
@@ -602,6 +683,130 @@ $('kit').innerHTML=(([h,...b])=>`<thead><tr>${h.map((c,i)=>`<th scope="col"${i?'
 const eur=v=>'€'+(Math.round(v/100)*100).toLocaleString('en-GB');
 $('dep').innerHTML=[[A,24640,.502],[B,27490,.502],[C,33990,.566],[D,35490,.566],[E,38490,.566],[V,28990,.667],[P,33900,.667],[H,28400,.667],[F,28230,.667]].map(([t,p,k])=>`<div><b>${t}</b><div class="trk" style="grid-template-columns:none;gap:0;width:${p/384.9}%"><span class="l" style="width:${(1-k)*100}%">-${eur(p*(1-k))}</span><span style="width:${k*100}%">${eur(p*k)} left</span></div></div>`).join('');
 $('rng').innerHTML=[['Atto 2 Boost, WLTP',90,'90 km',0],['Atto 2 Boost, winter report',70,'~70 km',0],['Atto 2 Boost, summer test minimum',75,'75 km',0],['Seal U Design (previous), WLTP',70,'70 km',1],['Seal U Design (previous), ADAC test',65,'65 km',1],['E 300 de, WLTP',54,'54 km',2],['E 300 e, WLTP',55,'55 km',2],['E 300 e, ADAC test',45,'45 km',2]].map(([t,v,l,s])=>`<div class="bar ${['','s','e'][s]}"><em>${t}</em><span><i style="width:${v/.95}%"></i></span><b>${l}</b></div>`).join('');
+}
+</script>
+<script>
+/* Buying checklist tab */
+{
+const $=i=>document.getElementById(i),KEY='byd-check';
+const load=k=>{try{return localStorage.getItem(k)}catch(e){return null}},save=(k,v)=>{try{localStorage.setItem(k,v)}catch(e){}};
+const tabs=['compare','checklist'];
+const show=(t,push)=>{tabs.forEach(x=>{$(x).hidden=x!==t;const b=$('tab-'+x);b.setAttribute('aria-selected',x===t);b.tabIndex=x===t?0:-1});if(push){history.replaceState(null,'',t==='checklist'?'#checklist':location.pathname+location.search);scrollTo(0,0)}};
+tabs.forEach((t,i)=>{$('tab-'+t).onclick=()=>show(t,true);$('tab-'+t).onkeydown=e=>{if(e.key==='ArrowRight'||e.key==='ArrowLeft'){const n=tabs[1-i];show(n,true);$('tab-'+n).focus()}}});
+const fromHash=()=>{if(location.hash==='#checklist')show('checklist')};fromHash();addEventListener('hashchange',fromHash);
+$('toCheck').onclick=e=>{e.preventDefault();show('checklist',true)};
+
+const L=(u,t)=>`<a class="go" href="${u}" rel="noopener">${t}</a>`;
+const hv=c=>c.d==='p'||c.d==='v',priv=c=>c.w==='r',is=m=>c=>c.m===m;
+const cover={e:'Mercedes plug-in hybrids: 6 years or 100,000 km from first registration.',x:'BMW plug-in hybrids: 6 years or 100,000 km for the X1 and X2 sold until 2022, and 8 years or 160,000 km for the X1 sold since then. BMW ties it to services done on time.',b:'BYD: up to 8 years or 250,000 km, depending on the model.',o:'Look it up in the warranty booklet of that make.'};
+const recalls=c=>{
+ if(c.m==='b')return'The KBA listed no BYD recall up to 10 December 2026. Ask for open workshop campaigns as well, because those never appear there.';
+ if(c.m==='x')return'Worth asking about: '+[c.d==='p'&&'high-voltage battery short circuit, built 2020 (10176 and 10284)',c.d==='p'&&'battery cells, built 2019 to 2021, very few cars (12159)','brake assistance can fail, built June 2022 to September 2024 (13586)','X1 rear seat belts trapped, built 2021 to 2023 (12710)','seat-belt tensioner, built early 2022 (11698)'].filter(Boolean).join('; ')+'. Numbers are KBA references.';
+ if(c.m==='e')return'Worth asking about: '+[c.d==='p'&&'wiring harness of plug-in hybrids, built 2020 to 2022 (12986)',c.d==='p'&&'engine overheating and oil loss on hybrids, built 2018 to 2021 (11077)','loss of drive, built May 2019 to October 2023 (14449R)','4MATIC gearbox cable, built up to April 2022 (13997R)','leaking coolant pump with fire risk, built 2017 to 2021 (11352)','12-volt battery mounting, built 2015 to 2022 (12205)'].filter(Boolean).slice(0,5).join('; ')+'. Numbers are KBA references.';
+ return'Ask for the repair invoice of every recall.'};
+const f=(v,c)=>typeof v==='function'?v(c):v;
+/* [id, title, explanation, German question or '', stop if bad, condition] */
+const ESS=[
+['fin','You have the chassis number before you travel','Every online check needs it. A seller who refuses it even after you explain why gives you nothing to check.','Bitte schicken Sie mir die Fahrgestellnummer (FIN).',1],
+['own',c=>priv(c)?'The seller is the registered keeper and the owner':'The dealer is the seller in the contract',c=>priv(c)?'If not, they need a Vollmacht (written power of attorney) and a copy of the owner\'s ID.':'With "im Kundenauftrag" (on behalf of a customer) the dealer only arranges the sale, and dealer liability can be missing.',c=>priv(c)?'Sind Sie der Halter und der Eigentümer des Autos?':'Sind Sie selbst der Verkäufer, oder verkaufen Sie im Kundenauftrag?',1],
+['acc','No accident, or every repair is explained','"Unfallfrei laut Vorbesitzer" only repeats what the last owner said. Ask for a clear statement and for the invoices.','Ist das Auto unfallfrei? Gab es Schäden, Reparaturen oder Nachlackierungen?',1],
+['km','The seller confirms the total distance','Ask for "tatsächliche Gesamtlaufleistung" (true total distance). "Abgelesen" (as read from the dial) is weaker.','Ist der Kilometerstand die tatsächliche Gesamtlaufleistung? Schreiben Sie das in den Vertrag?',1],
+['loan','No bank or leasing company still owns the car','If a loan is open, the bank usually keeps Teil II, the ownership-related registration paper. Pay only against a written release.','Ist das Auto vollständig bezahlt? Liegt die Zulassungsbescheinigung Teil II im Original vor?',1],
+['rec','Every recall has been done, with proof',recalls,'Sind alle Rückrufe und Serviceaktionen erledigt? Haben Sie einen Nachweis?',1],
+['soh','There is a recent battery test','You want a certificate with the chassis number, a date and the SoH (State of Health) in percent.','Wie hoch ist der Gesundheitszustand (SoH) der Hochvoltbatterie laut Zertifikat? Von wann ist die Messung?',1,hv],
+['cov','You know when the battery warranty ends',c=>cover[c.m],'Bis wann und bis zu welchem Kilometerstand gilt die Herstellergarantie für die Hochvoltbatterie?',0,hv],
+['mkt','The car was built for Germany, or the import is explained','The warranty starts at the first registration or handover, which can be earlier abroad. Ask a BYD partner to confirm the start date for this chassis number.','Ist das Auto für den deutschen Markt gebaut, oder ist es ein EU-Import? Wann hat die BYD-Garantie begonnen?',1,is('b')],
+['insp','You may have the car inspected before you sign','ADAC, TÜV, DEKRA and GTÜ partners do this. A refusal is a reason to leave.','Darf ich das Auto vor dem Kauf von ADAC, TÜV oder DEKRA prüfen lassen?',1]];
+const IMP=[
+['use','What the car was used for','Rental, taxi, driving-school and car-sharing use should lower the price.','War das Auto ein Mietwagen, Taxi, Fahrschulwagen, Carsharing- oder Vorführwagen?'],
+['prev','How many keepers, and for how long','Several short keepers in a row need an explanation.','Wie viele Vorbesitzer gab es, und wie lange hatten sie das Auto?'],
+['serv','Last service and next service',c=>({e:'Mercedes keeps a digital service report. Ask for the printout.',x:'BMW keeps a digital service history. Ask for the printout or photos of the screen in the car.',b:'BYD asks for a service every 12 months or 15,000 km on the DM-i cars. Missed ones can put the warranty at risk.',o:'Ask for the record and the invoices.'})[c.m],'Wann und bei welchem Kilometerstand war der letzte Service? Wann ist der nächste fällig? Bitte schicken Sie mir den Servicenachweis.'],
+['wear',c=>c.d==='d'?'Gearbox oil and exhaust cleaning':'Gearbox oil and spark plugs',c=>c.d==='d'?'The AdBlue system and its NOx sensors are the usual weak spot on this diesel. Ask what has been replaced.':'Spark plugs are due at about 60,000 to 75,000 km. Sources disagree on gearbox oil, so ask what was done.',c=>c.d==='d'?'Wurde das Getriebeöl gewechselt? Gab es Reparaturen am AdBlue-System oder an den NOx-Sensoren?':'Wurden das Getriebeöl und die Zündkerzen gewechselt? Wann?',0,c=>c.m==='e'&&c.d!=='v'],
+['chg','How it charges, and which cables come with it','Test it for ten minutes at a public charger near the seller.','Mit wie viel kW lädt das Auto? Sind alle Ladekabel dabei? Gab es Probleme beim Laden?',0,hv],
+['app','The previous owner\'s app account will be removed','Someone who is still linked could locate or unlock the car. One BYD forum user needed the dealer to pass the new owner\'s email address to BYD.','Wird das App-Konto des Vorbesitzers vor der Übergabe gelöscht?',0,c=>c.m!=='o'],
+['hu','Roadworthiness test (HU) and its last report','Less than 12 months left is a reason to ask for a new one.','Bis wann ist die HU gültig? Bitte schicken Sie mir den letzten HU-Bericht.'],
+['tyr','Tyres, brakes and a second set of wheels','A set of tyres or brakes can cost several hundred euros.','Wie alt sind die Reifen, und wie viel Profil haben sie? Wie sind die Bremsen? Gibt es einen zweiten Radsatz?'],
+['war','What the dealer guarantee covers','Garantie is a voluntary promise with conditions. It comes on top of the legal liability for defects, called Gewährleistung.','Welche Garantie ist im Preis enthalten, wie lange, und welche Teile deckt sie ab?',0,c=>!priv(c)],
+['why','Why they are selling','Compare the answer with the ad and the papers.','Warum verkaufen Sie das Auto, und wie lange hatten Sie es?',0,priv],
+['fee','The final price','Without subsidy, trade-in or loan conditions, and with all fees.','Was ist der Endpreis mit allen Gebühren, ohne Förderung, Inzahlungnahme oder Finanzierung?',0,c=>!priv(c)]];
+const lim=t=>`<br><span class="lim">Cannot show: ${t}</span>`;
+const WEB=[
+['wrec','The maker shows no open recall',c=>({
+ e:'Free. Enter the chassis number on Mercedes\' own page. It covers recalls and voluntary campaigns. If it doesn\'t load, call 00800 12 777 777.'+lim('accidents, distance or service history.')+'<br>'+L('https://www.mercedes-benz.de/passengercars/services/recall.html','Mercedes recall check'),
+ x:'Free. Enter all 17 characters on BMW\'s own page.'+lim('accidents, distance or service history.')+'<br>'+L('https://www.bmw.de/rueckrufe','BMW recall check'),
+ b:'I found no BYD page in Germany that checks a chassis number. Ask an authorised BYD workshop, or call 00800 10203000, and get the answer in writing.<br>'+L('https://www.byd.com/de/contact-us','BYD contact'),
+ o:'Look for "Rückruf" on the maker\'s German website, or ask a dealer of that make.'})[c.m],1],
+['wkba','You know the official recalls for this model','Free, from the KBA (Kraftfahrt-Bundesamt, the federal motor authority). Search by make, model and year, then ask the seller about each entry.'+lim('whether this one car was repaired, because it takes no chassis number.')+'<br>'+L('https://www.kba-online.de/rrdb/buerger/','KBA recall database')],
+['weq','The factory equipment matches the ad',c=>({
+ e:'mb.vin lists the factory options and shows pictures of the car as built. Forum users describe it as free. Check trim, colour and extras such as code 443, the heated steering wheel. The site names no operator, so enter only the chassis number. lastvin.com does the same job, but its front page shows recently searched chassis numbers to everyone.'+lim('accidents, distance, repairs or recalls.')+'<br>'+L('https://mb.vin/','mb.vin'),
+ x:'bimmer.work and mdecoder.com list the factory options. Neither belongs to BMW, and forum users report errors on both, so treat a mismatch as a question for the seller.'+lim('accidents, distance, repairs or recalls.')+'<br>'+L('https://bimmer.work/','bimmer.work')+L('https://www.mdecoder.com/','mdecoder.com'),
+ b:'I found no decoder that I would trust for BYD. Compare the car with the trim table in the Compare tab, and ask a BYD partner to confirm trim, model year and warranty start.'+lim('nothing about the past of the car.'),
+ o:'Ask a dealer of that make for the equipment list.'})[c.m]],
+['whis','A history report shows nothing that contradicts the seller','CARFAX costs from €29.99 for one car or €49.99 for three. carVertical costs €38.99 for one or €59.97 for three. Both collect reported damage and distance readings from several countries, so they help most with imported cars. Buy one only when you are serious about the car.'+lim('damage or readings that nobody reported. ADAC calls such databases incomplete.')+'<br>'+L('https://www.carfax.eu/de','CARFAX')+L('https://www.carvertical.com/de','carVertical')],
+['wfsd','The seller requested the inspection distances','FSD (Fahrzeugsystemdaten) stores the distance read at each roadworthiness test, plus the defects found. Only the registered keeper can ask, and only for their own period. They email a copy of their ID and registration paper to datenschutz@fsd-web.de. A private seller can do this for you, a dealer usually can\'t.'+lim('periods of earlier keepers, or accidents.')+'<br>'+L('https://www.adac.de/rund-ums-fahrzeug/auto-kaufen-verkaufen/gebrauchtwagenkauf/tacho-manipulation/','ADAC explains the request'),0,priv],
+['whi2','The seller requested the insurers\' record','HIS is the insurers\' warning system. It can hold total losses and damage that was paid out without a repair invoice. Only the keeper can request it, and guides mention waits of up to several weeks.'+lim('accidents that were repaired normally or never reported.')+'<br>'+L('https://besurance-his.de/selbstauskunft','HIS request'),0,priv],
+['wimp','An imported car has clean records abroad','Belgium: ask for the Car-Pass, the official distance certificate. Netherlands: the RDW register is free but needs the old Dutch number plate.<br>'+L('https://www.car-pass.be/en','Car-Pass')+L('https://ovi.rdw.nl/','RDW number plate check')],
+['wsel',c=>priv(c)?'The ad doesn\'t look like a scam':'The dealer exists and is solvent',c=>priv(c)?'Warning signs are a very low price, pressure, a car "abroad" and payment before viewing. Search the text and photos of the ad for copies.<br>'+L('https://www.adac.de/rund-ums-fahrzeug/auto-kaufen-verkaufen/gebrauchtwagenkauf/betrug/','ADAC on fraud'):'Compare the company name in the Impressum (legal notice) with the ad, the trade register and the official insolvency notices. All three are free.<br>'+L('https://www.handelsregister.de/','Trade register')+L('https://neu.insolvenzbekanntmachungen.de/','Insolvency notices'),1],
+['wsto','Nothing suggests the car is stolen','Germany has no public police lookup. If you have doubts, take the chassis number to a police station. Whether they check it depends on the station. With a private seller, meet at the registration office and re-register the car together, as the police advise.',1]].map(x=>[x[0],x[1],x[2],'',x[0]==='wsto'?1:x[3]||0,x[4]]);
+const DOC=[
+['dfin','The chassis number is identical everywhere','Compare the car (windscreen edge, type plate, stamped number) with Teil I, Teil II, the service record and the contract. Look for scratches or fresh paint around it.',1],
+['dorg','Teil I and Teil II are originals','Zulassungsbescheinigung Teil I is the vehicle licence, Teil II the ownership-related paper. Check stamps and watermarks. Teil II also shows the first registration and the number of keepers.',1],
+['did',c=>priv(c)?'The seller\'s ID matches the name in Teil II':'The company in the contract is the company you are dealing with',c=>priv(c)?'If the names differ, ask for the written power of attorney and the owner\'s contact details.':'Name and address in the "Verkäufer" (seller) box must match the Impressum and the bank account.',1],
+['dbank','No open loan, or a written release from the bank','If Teil II is missing because a bank holds it, call the bank yourself and agree how the money and the paper change hands.',1],
+['dkm','All distances rise over time','Line up the HU reports, service entries, invoices and the display in the car. One lower number later on is a stop.',1],
+['dserv','The service record is complete',c=>({e:'Ask for the printed digital service report (Digitaler Servicebericht) with date and distance of each visit. Any Mercedes partner can print it, usually for the keeper.',x:'On the screen in the car, look under vehicle status, service requirements, service history. Menu names vary. Work by independent garages can be missing there, so ask for the invoices too.',b:'Ask for the invoice of every yearly service and a written confirmation from a BYD partner that the warranty is intact.',o:'Match each stamp or digital entry with an invoice.'})[c.m],1],
+['dsoh','The battery certificate belongs to this car','Chassis number, date and percentage must be on it. New Mercedes and BMW batteries carry a maker\'s certificate with the warranty limits.',1,hv],
+['drec','Recall work is on paper','A workshop invoice or a printout from a brand dealer. "Has surely been done" is no proof.',1],
+['dhu','The latest HU report is there','Read the "Mängel" (defects) section. The date must fit the stamp in Teil I.',0],
+['drep','Invoices for accident and paint repairs','They show what was damaged and who repaired it. Photos from before the repair are even better.',0],
+['dwar',c=>({e:'Junge Sterne papers, if promised',x:'BMW Premium Selection papers, if promised',b:'BYD warranty start date in writing',o:'Warranty papers, if promised'})[c.m],c=>c.m==='b'?'The warranty follows the car, so you need its start date and proof of each service.':'The guarantee must name this chassis number, its length and what it excludes.',0],
+['dcoc','CoC paper for an import','The certificate of conformity (EG-Übereinstimmungsbescheinigung) is needed to register a car in Germany for the first time.',0,c=>c.m==='b'||c.m==='o'],
+['dkey','All keys, cables and wheels are in front of you','Count them, then write the number into the contract.',0],
+['dcon','The contract repeats every promise','Look for: unfallfrei, tatsächliche Gesamtlaufleistung, number of keepers, recalls done, battery percentage, guarantee and final price. Pay only when the car, both papers and all keys are handed over.',1]].map(x=>[x[0],x[1],x[2],'',x[3],x[4]]);
+const groups=[['g-ess','Essential questions',ESS],['g-imp','Important questions',IMP],['g-web','',WEB],['g-doc','',DOC]];
+
+const blank=()=>({n:'',m:'e',d:'p',w:'h',v:'',t:'',a:{}});
+let st={i:0,cars:[blank()]};try{const s=JSON.parse(load(KEY));if(s&&Array.isArray(s.cars)&&s.cars.length)st={i:Math.min(s.i|0,s.cars.length-1),cars:s.cars.map(c=>({...blank(),...c}))}}catch(e){}
+const cur=()=>st.cars[st.i],keep=()=>save(KEY,JSON.stringify(st)),list=g=>g.filter(x=>!x[5]||x[5](cur())),allItems=()=>groups.flatMap(g=>list(g[2]));
+const mk={e:'Mercedes E-Class',x:'BMW X1 or X2',b:'BYD',o:'Another car'},esc=s=>s.replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'})[c]);
+const label=(c,i)=>(i+1)+'. '+(c.n||mk[c.m]);
+const fillSel=()=>{$('cSel').innerHTML=st.cars.map((c,i)=>`<option value="${i}">${esc(label(c,i))}</option>`).join('');$('cSel').value=st.i};
+const fin=()=>{const v=cur().v,o=$('finmsg');if(!v){o.textContent='';return}
+ if(v.length!==17){o.textContent=`${v.length} characters so far. It needs 17.`;return}
+ if(/[^A-HJ-NPR-Z0-9]/.test(v)){o.textContent='A chassis number never contains the letters I, O or Q, or any symbols. Check for a 1 or a 0.';return}
+ const m=cur().m,w=v.slice(0,3),ok={e:/^(WDD|W1K)/,x:/^(WBA|WBS|WBX|WBY|WB[0-9])/,b:/^(LGX|LC0)/}[m];
+ let s=ok?(ok.test(v)?`The first characters (${w}) fit ${m==='e'?'Mercedes':m==='x'?'BMW':'BYD'}.`:`I don't recognise ${w} for this make. Compare it with Teil I before you rely on it.`):'The length and characters are fine.';
+ if(m==='e'&&ok.test(v)){const t=v.slice(3,6),b=v.slice(3,9);s+=t==='213'?' 213 is the E-Class series built until 2023'+({'213053':', and 213.053 is the E 300 e.','213011':', and 213.011 is the E 300 de 4MATIC.'}[b]||'.'):t==='214'?' 214 is the E-Class series sold since 2023.':''}
+ o.textContent=s+' This checks the format only.'};
+const draw=()=>{const c=cur();$('cName').value=c.n;$('cMake').value=c.m;$('cFuel').value=c.d;$('cWho').value=c.w;$('cFin').value=c.v;$('cNote').value=c.t;
+ groups.forEach(([id,h,g])=>{$(id).innerHTML=(h?`<h3>${h}</h3>`:'')+list(g).map(x=>`<article><div><b>${f(x[1],c)}</b><p>${f(x[2],c)}</p>${x[3]?`<p class="de" lang="de">${f(x[3],c)}</p>`:''}${x[4]?'<span class="st">Stop if not</span>':''}</div><div class="yn" role="group" aria-label="${esc(f(x[1],c))}">${[['ok','Fine'],['no','Problem']].map(([v,t])=>`<button type="button" data-i="${x[0]}" data-v="${v}" aria-pressed="${c.a[x[0]]===v}">${t}</button>`).join('')}</div></article>`).join('')});
+ fin();verdict()};
+const res=()=>{const c=cur(),l=allItems(),p=l.filter(x=>c.a[x[0]]==='no'),s=p.filter(x=>x[4]),o=l.filter(x=>!c.a[x[0]]);
+ return{c,l,p,s,o,h:s.length?'Do not sign yet':o.length?`${l.length-o.length} of ${l.length} checks done`:p.length?'You can sign, after talking about the price':'Every check passed'}};
+const verdict=()=>{const{c,p,s,o,h}=res(),[b,t]=$('res').querySelectorAll('b,p');b.textContent=h;
+ t.textContent=s.length?'Not OK yet: '+s.map(x=>f(x[1],c)).join('; '):o.length?'Next: '+f(o[0][1],c):p.length?'Use these for the price: '+p.map(x=>f(x[1],c)).join('; '):'Have the car inspected, then sign.'};
+$('checklist').addEventListener('click',e=>{const b=e.target.closest('.yn button');if(!b)return;const a=cur().a,i=b.dataset.i;if(a[i]===b.dataset.v)delete a[i];else a[i]=b.dataset.v;for(const x of b.parentNode.children)x.setAttribute('aria-pressed',a[i]===x.dataset.v);keep();verdict()});
+$('cSel').onchange=e=>{st.i=+e.target.value;keep();draw()};
+$('cNew').onclick=()=>{st.cars.push({...blank(),m:cur().m,d:cur().d,w:cur().w});st.i=st.cars.length-1;keep();fillSel();draw();$('cName').focus()};
+$('cName').oninput=e=>{cur().n=e.target.value;keep();fillSel()};
+$('cNote').oninput=e=>{cur().t=e.target.value;keep()};
+$('cFin').oninput=e=>{const v=e.target.value.toUpperCase().replace(/[\s-]/g,'');cur().v=v;if(e.target.value!==v)e.target.value=v;keep();fin()};
+[['cMake','m'],['cFuel','d'],['cWho','w']].forEach(([i,k])=>$(i).onchange=e=>{cur()[k]=e.target.value;keep();fillSel();draw()});
+const copy=async(b,t)=>{const o=b.dataset.o||(b.dataset.o=b.textContent);try{await navigator.clipboard.writeText(t);b.textContent='Copied'}catch(e){b.textContent='Copying is blocked here'}setTimeout(()=>b.textContent=o,2500)};
+[['cMsg',ESS],['cMsg2',IMP]].forEach(([id,g])=>$(id).onclick=e=>{const c=cur(),q=list(g).filter(x=>!c.a[x[0]]);if(!q.length)return;
+ copy(e.target,`Guten Tag,\n\nich interessiere mich für Ihr Auto${c.n?': '+c.n:''}. Bitte beantworten Sie mir diese Fragen:\n\n${q.map((x,i)=>`${i+1}. ${f(x[3],c)}`).join('\n')}\n\nVielen Dank und freundliche Grüße`)});
+$('cCopy').onclick=e=>{const{c,p,o,h}=res(),t=x=>(x[4]?'[stop] ':'')+f(x[1],c);copy(e.target,`${c.n||mk[c.m]}${c.v?'\nFIN: '+c.v:''}\n${h}\n\nProblems:\n${p.map(t).join('\n')||'None'}\n\nStill open:\n${o.map(t).join('\n')||'None'}\n\nNotes: ${c.t||'None'}`)};
+
+const cell=v=>`<td class="${v==='Yes'?'y':v[0]==='P'?'':'n'}">${v}</td>`;
+$('tools2').innerHTML='<thead><tr><th class="name" scope="col">Source</th>'+['Equipment','Recalls','Distance','Accidents','Bank loan','Price'].map(h=>`<th scope="col">${h}</th>`).join('')+'</tr></thead><tbody>'+[
+['Maker\'s recall page','No','Yes','No','No','No','Free'],
+['KBA recall database','No','Partly, by model','No','No','No','Free'],
+['mb.vin, bimmer.work, mdecoder','Yes','No','No','No','No','Free, per users'],
+['CARFAX, carVertical','Partly','No','Partly','Partly','No','€29.99 and €38.99'],
+['FSD, asked by the keeper','No','No','Partly','No','No','Not stated by ADAC'],
+['HIS, asked by the keeper','No','No','No','Partly','No','Free, per guides']].map(([n,...v])=>`<tr><th class="name" scope="row">${n}</th>${v.slice(0,5).map(cell).join('')}<td>${v[5]}</td></tr>`).join('')+'</tbody>';
+$('src2').innerHTML=[['KBA recall database','https://www.kba-online.de/rrdb/buerger/'],['ADAC: odometer fraud and the FSD request, January 2026','https://www.adac.de/rund-ums-fahrzeug/auto-kaufen-verkaufen/gebrauchtwagenkauf/tacho-manipulation/'],['ADAC: buying a used car','https://www.adac.de/rund-ums-fahrzeug/auto-kaufen-verkaufen/gebrauchtwagenkauf/gebrauchtwagen-kaufen/'],['ADAC: used-car checklist (PDF)','https://assets.adac.de/image/upload/v1741860511/ADAC-eV/KOR/Text/PDF/NEU_Gebrauchtwagenkauf_Checkliste-2503_ycwnsx.pdf'],['Besurance HIS: request for a vehicle','https://besurance-his.de/selbstauskunft'],['besa: what HIS stores','https://www.besa-gutachter.de/ratgeber/his-vorschaden/'],['CARFAX prices','https://www.carfax.eu/de/preise'],['carVertical prices','https://www.carvertical.com/de/pricing'],['ClarityCheck: EU page with trial terms','https://claritycheck.com/reverse-vin-lookup-eu'],['Trustpilot: ClarityCheck reviews','https://www.trustpilot.com/review/claritycheck.com'],['Motor-Talk: users on mb.vin','https://www.motor-talk.de/forum/fin-entschluesseln-t7852251.html?page=1'],['Bimmerpost: users on bimmer.work','https://g05.bimmerpost.com/beta/showthread/1303748/bmw-vin-decoder-specs-of-bmw-cars-since-1928/page/9'],['Mercedes: digital service report for workshops','https://b2bconnect.mercedes-benz.com/de/help/faq/software/dsb'],['BMW plug-in battery certificate (PDF)','https://www.bmw.de/content/dam/bmw/marketDE/bmw_de/topics/neuwagen/gewaerleistung/2026_Zertifikat_BMW_PHEV_Gen4_5pdf.pdf.coredownload.pdf'],['BYD warranty terms','https://www.byd.com/de/garantiebedingungen'],['BYD Today: used BYD guide','https://bydtoday.com/de/byd-gebrauchtwagen-deutschland/'],['BYD Seal Forum: removing the previous owner','https://www.byd-seal-forum.de/forum/thread/669-gebrauchten-seal-was-beachten-wegen-app-usw/'],['ARCD: stolen cars and the police','https://www.arcd.de/magazin/tipps-wissen/betrugsmaschen-mit-gestohlenen-fahrzeugen/']].map(([t,u])=>`<li><a href="${u}" rel="noopener">${t}</a></li>`).join('');
+fillSel();draw();
 }
 </script>
 </body>
