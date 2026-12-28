@@ -14,6 +14,16 @@ One page that compares new BYD plug-in hybrids (Atto 2 DM-i and Seal U DM-i, fiv
 6. **Insurance by no-claims class.**
 7. **Service intervals, full specification by trim, faults and recalls**, value after three years, and electric range.
 
+## Buying checklist tab
+
+Open it with the second tab or with `#checklist` at the end of the address. Pick the make (Mercedes E-Class, BMW X1 or X2, BYD or another), the engine and the seller type, and the list adapts.
+
+1. **Questions for the seller**, essential and important kept apart, with German messages to copy.
+2. **Online checks** by chassis number, with links, prices and what each source cannot show.
+3. **Documents to check at the car.**
+
+You can keep several cars side by side. Marks, notes and chassis numbers are stored in the browser only. Sources were looked up on 28 December 2026.
+
 ## How to use it
 
 Open the page, or download `index.html` and open it in a browser. There is nothing to install.
