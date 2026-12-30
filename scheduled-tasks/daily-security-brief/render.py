@@ -100,18 +100,19 @@ board = sorted(({"tool": f["tool"], "id": c["id"], "added": date.fromisoformat(k
 overdue = [b for b in board if b["due"] < today]
 
 # ---------- email ----------
-FONT = "font-family:'Segoe UI',Roboto,Helvetica,Arial,sans-serif;"
+FONT = "font-family:Segoe UI,Arial,sans-serif;"
 INK, SOFT, LINE = "#1A2338", "#55607A", "#D9DFEA"
+BASE = f"border-collapse:collapse;{FONT}font-size:13px;line-height:19px;color:{INK}"  # cells inherit this from their table
 
 
 def chip(text, colour, solid=True):
     look = f"background:{colour};color:#FFFFFF" if solid else f"background:#FFFFFF;color:{colour};border:1px solid {colour}"
-    return (f'<span style="{look};{FONT}font-size:11px;font-weight:600;line-height:16px;padding:1px 7px;'
-            f'border-radius:4px;display:inline-block;margin:0 4px 4px 0;white-space:nowrap">{e(text)}</span>')
+    return (f'<span style="{look};font-size:11px;font-weight:600;line-height:16px;padding:1px 7px;'
+            f'border-radius:4px;display:inline-block;margin:0 4px 4px 0">{e(text)}</span>')
 
 
 def email_links(sources):
-    return "<br>".join(f'<a href="{e(s["url"])}" style="color:#1D4FA8;{FONT}font-size:12px">{e(s["name"])}</a>' for s in sources)
+    return "<br>".join(f'<a href="{e(s["url"])}" style="color:#1D4FA8">{e(s["name"])}</a>' for s in sources)
 
 
 def heading(text, note=""):
@@ -125,17 +126,17 @@ def email_group(priority):
     rows = [f for f in findings if f["priority"] == priority]
     if not rows:
         return ""
-    head = f"{FONT}font-size:12px;font-weight:600;color:{SOFT};text-align:left;padding:8px 10px;border-bottom:1px solid {LINE};background:#F5F7FB"
-    cell = f"{FONT}font-size:13px;line-height:19px;color:{INK};padding:12px 10px;vertical-align:top;border-bottom:1px solid {LINE}"
+    head = f"font-size:12px;font-weight:600;color:{SOFT};text-align:left;padding:8px 10px;border-bottom:1px solid {LINE};background:#F5F7FB"
+    cell = f"padding:12px 10px;vertical-align:top;border-bottom:1px solid {LINE}"
     out = (f'<tr><td class="p" style="padding:22px 24px 0"><table role="presentation" width="100%" cellpadding="0" cellspacing="0" '
-           f'style="border-collapse:collapse"><tr><td colspan="4" bgcolor="{colour}" style="background:{colour};color:#FFFFFF;'
+           f'style="{BASE}"><tr><td colspan="4" bgcolor="{colour}" style="background:{colour};color:#FFFFFF;'
            f'{FONT}padding:11px 14px;border-radius:6px 6px 0 0"><span style="font-size:17px;font-weight:700">{NAME[priority]}: '
            f'{len(rows)}</span><span style="font-size:13px">&nbsp;&nbsp;{e(meaning)}</span></td></tr>'
            f'<tr class="hd"><th width="19%" style="{head}">Your tool</th><th width="37%" style="{head}">What happened</th>'
            f'<th width="32%" style="{head}">What to do</th><th width="12%" style="{head}">Sources</th></tr>')
     for f in rows:
         due = deadline(f)
-        cves = "".join(f'<div style="{FONT}font-size:12px;color:{SOFT}">{e(c["id"])}'
+        cves = "".join(f'<div style="font-size:12px;color:{SOFT}">{e(c["id"])}'
                        + (f', <b style="color:{INK}">{c["score"]:.1f}</b>' if c.get("score") is not None else ", no score yet")
                        + "</div>" for c in f.get("cves", []))
         out += (f'<tr><td class="c" bgcolor="{tint}" style="{cell};background:{tint};border-left:4px solid {colour}"><b>{e(f["tool"])}</b>'
@@ -174,10 +175,10 @@ def email_week():
 def email_breaches():
     if not brief.get("breaches"):
         return ""
-    cell = f"{FONT}font-size:13px;line-height:19px;color:{INK};padding:9px 10px;vertical-align:top;border-bottom:1px solid {LINE}"
-    head = f"{FONT}font-size:12px;font-weight:600;color:#FFFFFF;text-align:left;padding:8px 10px;background:#2B3A5E"
+    cell = f"padding:9px 10px;vertical-align:top;border-bottom:1px solid {LINE}"
+    head = f"font-size:12px;font-weight:600;color:#FFFFFF;text-align:left;padding:8px 10px;background:#2B3A5E"
     return heading("Notable breaches") + (
-        '<tr><td style="padding:0 24px"><table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="border-collapse:collapse">'
+        f'<tr><td class="p" style="padding:0 24px"><table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="{BASE}">'
         f'<tr class="hd"><th width="24%" style="{head}">Organisation</th><th width="46%" style="{head}">What was exposed</th>'
         f'<th width="14%" style="{head}">Status</th><th width="16%" style="{head}">Source</th></tr>'
         + "".join(f'<tr><td class="c" style="{cell}"><b>{e(b["org"])}</b>{"<br>" + chip("Your supplier", "#0B6477") if b.get("supplier") else ""}</td>'
@@ -402,5 +403,7 @@ for name, content in (("email.html", email), ("email.txt", "\n".join(text)), (re
     print(f"{name}: {len(raw):,} bytes, sha256:{hashlib.sha256(raw).hexdigest()}:{os.path.abspath(name)}")
 print("Subject: Daily security brief, " + f"{today.day:02d} {today:%b %Y}: " + (
     f"{counts['ACT NOW']} act now, {counts['THIS WEEK']} this week" if findings else "no matches"))
-if len(email.encode()) > 95_000:
-    print("Warning: Gmail cuts off emails above about 102 KB. Shorten the brief.")
+total = len(email.encode()) + len("\n".join(text).encode())
+if total > 60_000:
+    sys.exit(f"The email and its text version are {total:,} bytes together. The limit is 60,000. "
+             "Move the lowest-ranked findings to 'more', then run this again.")
