@@ -85,11 +85,11 @@ Search Gmail for messages you sent in the last 7 days with a subject that starts
 They live in a public repository. Both the version and the checksum are fixed, so nobody can change what you run.
 
 ```bash
-BASE=https://raw.githubusercontent.com/KeyboardMonkey/vibe-artifacts/afb45703af44785cb4a90cbfe2fe8b0cc84d15c5/scheduled-tasks/daily-security-brief
+BASE=https://raw.githubusercontent.com/KeyboardMonkey/vibe-artifacts/420010e54e38a2d2d950ba00397888859c45faec/scheduled-tasks/daily-security-brief
 curl -fsSLO $BASE/collect.py && curl -fsSLO $BASE/render.py && curl -fsSLO $BASE/brief-example.json
 sha256sum -c <<'SUMS'
 73433cb31bdb79ed31a09a9c33456d8de5703e70006fb23865e19a01f0b087f9  collect.py
-787ce1d3f7d7fa9ec7fbfa0fb61989bad4e085c9364734985461fbefb7b927a4  render.py
+a8d82e5cdccfb35d0b15ac3d918cdbfd851673e99546fa154e86dd9e34e7225d  render.py
 SUMS
 ```
 
@@ -184,7 +184,7 @@ Follow `brief-example.json` exactly. It shows every field.
 python3 render.py brief.json
 ```
 
-It checks the brief, calculates every count, deadline and chart, and writes `email.html`, `email.txt` and `security-brief-DATE.html`. If it lists problems, fix `brief.json` and run it again. Never edit the output files by hand.
+It checks the brief, calculates every count, deadline and chart, and writes `email.html`, `email.txt` and `security-brief-DATE.html`. If it lists problems, fix `brief.json` and run it again. It also stops if the email is too large to send: then move the lowest-ranked findings to `more`. Never edit the output files by hand.
 
 Then compare each CVE, score, version and link in `brief.json` with what you read. Correct anything you cannot support.
 
