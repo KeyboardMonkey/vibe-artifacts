@@ -1,0 +1,10 @@
+Vendor,Tool,Severity,Aliases
+SonicWall,Remote access gateway,P0,
+Red Hat,Keycloak single sign-on,P0,keycloak
+Halo Service Solutions,Service desk run by our IT provider,P1,halopsa
+Teclib,IT inventory,P1,glpi
+PaperCut,Print management,P1,
+Apache Software Foundation,Message broker,P1,activemq; -apache software foundation
+Canonical,Admin workstations,P2,ubuntu; vim
+Cacti,Network monitoring,P3,
+Python Software Foundation,Internal scripts,P3,pypi:requests

@@ -9,7 +9,7 @@
 
 <p align="center">
   <a href="https://keyboardmonkey.github.io/vibe-artifacts/"><img alt="Live on GitHub Pages" src="https://img.shields.io/badge/live-GitHub%20Pages-1f6feb?style=for-the-badge&amp;logo=github&amp;logoColor=white"></a>
-  <img alt="21 pages" src="https://img.shields.io/badge/pages-21-A3242B?style=for-the-badge">
+  <img alt="22 pages" src="https://img.shields.io/badge/pages-22-A3242B?style=for-the-badge">
   <img alt="Build step: none" src="https://img.shields.io/badge/build%20step-none-2E9E63?style=for-the-badge">
   <img alt="Languages: English, Urdu, German" src="https://img.shields.io/badge/languages-EN%20%C2%B7%20UR%20%C2%B7%20DE-7C66DC?style=for-the-badge">
   <a href="https://github.com/KeyboardMonkey/vibe-artifacts/commits/main"><img alt="Last commit" src="https://img.shields.io/github/last-commit/KeyboardMonkey/vibe-artifacts?style=for-the-badge&amp;color=E59A12"></a>
@@ -23,6 +23,7 @@
 <p align="center">
   <a href="#ai-and-claude">🤖 AI and Claude</a> &nbsp;·&nbsp;
   <a href="#security">🛡️ Security</a> &nbsp;·&nbsp;
+  <a href="#scheduled-tasks">⏰ Scheduled tasks</a> &nbsp;·&nbsp;
   <a href="#germany-and-family">👪 Germany and family</a> &nbsp;·&nbsp;
   <a href="#finance">💶 Finance</a> &nbsp;·&nbsp;
   <a href="#other">🧰 Other</a> &nbsp;·&nbsp;
@@ -35,24 +36,24 @@
 <table>
   <tr>
     <td width="44%" valign="top">
-      <a href="https://keyboardmonkey.github.io/vibe-artifacts/car-comparison/">
+      <a href="https://keyboardmonkey.github.io/vibe-artifacts/scheduled-tasks/daily-security-brief/">
         <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="./assets/readme/car-comparison-dark.png">
-          <img alt="Plug-in hybrid comparison: scale drawings of the BYD Atto 2, BYD Seal U and Mercedes E-Class saloon" src="./assets/readme/car-comparison-light.png" width="100%">
+          <source media="(prefers-color-scheme: dark)" srcset="./assets/readme/daily-security-brief-dark.png">
+          <img alt="Sample security brief: a red headline panel with counts per priority, followed by three insights" src="./assets/readme/daily-security-brief-light.png" width="100%">
         </picture>
       </a>
     </td>
     <td valign="top">
-      <h3>Plug-in hybrids: new BYD or used E-Class?</h3>
-      <p><b>Every used E 300 e and E 300 de saloon I could find up to €35,000, next to the new BYDs.</b> The E-Class costs about as much per year as a new Atto 2.</p>
+      <h3>A daily security brief for your own tools</h3>
+      <p><b>A prompt that turns Claude into a scheduled cloud task.</b> Every morning it checks 24 official and news sources against your asset list and emails you what matters.</p>
       <ul>
-        <li>🔎 38 real cars with service, accident, battery, warranty and seller details</li>
-        <li>💶 Yearly cost that adjusts to distance, charging and no-claims class</li>
-        <li>💬 A ready German message with the questions to ask the seller</li>
-        <li>🔧 Service intervals, recalls and known faults</li>
-        <li>📋 Full specs by trim, with a differences-only view</li>
+        <li>📧 One coloured email, sorted by what to fix first</li>
+        <li>📎 HTML report attached: deadline board, charts, checklist</li>
+        <li>🗓️ Critical items for the running week</li>
+        <li>☁️ Runs in the cloud, with your computer on or off</li>
+        <li>🔒 Your asset list stays in your own private task</li>
       </ul>
-      <p><a href="https://keyboardmonkey.github.io/vibe-artifacts/car-comparison/"><b>Open the comparison →</b></a> &nbsp;·&nbsp; <a href="./car-comparison">notes and sources</a></p>
+      <p><a href="https://keyboardmonkey.github.io/vibe-artifacts/scheduled-tasks/daily-security-brief/"><b>Open the sample report →</b></a> &nbsp;·&nbsp; <a href="./scheduled-tasks/daily-security-brief">prompt and setup</a></p>
     </td>
   </tr>
 </table>
@@ -111,6 +112,13 @@
     <td align="right"><sub>retired</sub></td>
   </tr>
   <tr>
+    <th colspan="2" align="left"><a id="scheduled-tasks"></a>⏰ Scheduled tasks <sup>1</sup></th>
+  </tr>
+  <tr>
+    <td><a href="https://keyboardmonkey.github.io/vibe-artifacts/scheduled-tasks/daily-security-brief/"><b>Daily security brief</b></a> 🆕<br><sub>Prompt for a Claude cloud task that matches new vulnerabilities and breaches to your own asset list and emails a brief with an HTML report (<a href="https://github.com/KeyboardMonkey/vibe-artifacts/blob/main/scheduled-tasks/daily-security-brief/PROMPT.md">prompt</a>)</sub></td>
+    <td align="right"><sub><a href="./scheduled-tasks">scheduled-tasks</a></sub></td>
+  </tr>
+  <tr>
     <th colspan="2" align="left"><a id="germany-and-family"></a>👪 Germany and family <sup>5</sup></th>
   </tr>
   <tr>
@@ -130,7 +138,7 @@
     <td align="right"><sub><a href="./newborn-care">newborn-care</a></sub></td>
   </tr>
   <tr>
-    <td><a href="https://keyboardmonkey.github.io/vibe-artifacts/car-comparison/"><b>Plug-in hybrid comparison</b></a> 🆕<br><sub>BYD Atto 2 and Seal U against used Mercedes E 300 e and E 300 de saloons: 38 real German ads, specs, insurance, service intervals and yearly cost</sub></td>
+    <td><a href="https://keyboardmonkey.github.io/vibe-artifacts/car-comparison/"><b>Plug-in hybrid comparison</b></a><br><sub>BYD Atto 2 and Seal U against used Mercedes E 300 e and E 300 de saloons: 38 real German ads, specs, insurance, service intervals and yearly cost</sub></td>
     <td align="right"><sub><a href="./car-comparison">car-comparison</a></sub></td>
   </tr>
   <tr>

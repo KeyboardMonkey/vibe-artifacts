@@ -1,0 +1,384 @@
+{
+ "date": "2026-12-30",
+ "notice": "Sample for a made-up company. The vulnerabilities are real and were current on 30 December 2026.",
+ "headline": "Take the SonicWall console off the internet, then patch print management and IT inventory",
+ "window": "Covers 28 Dec 06:00 to 30 Dec 06:00, Berlin time.",
+ "insights": [
+  "Three of the four urgent items are management tools: remote access, print and inventory. None of them needs to be reachable from the internet.",
+  "PaperCut went from warning to patch in one day. Attackers needed several flaws together, so a partial fix is not enough.",
+  "The service desk is run by a supplier, so only they can confirm that it was updated."
+ ],
+ "findings": [
+  {
+   "priority": "ACT NOW",
+   "tool": "Remote access gateway",
+   "level": "P0",
+   "area": "SonicWall",
+   "title": "SonicWall SMA1000 lets outsiders into its console",
+   "what": "Attackers who can reach the management interface can read the configuration and change security settings without login. Firmware 12.4.3-03670 and older.",
+   "cves": [
+    {
+     "id": "CVE-2026-152654",
+     "score": 9.8,
+     "by": "CVE record"
+    }
+   ],
+   "exploited": "yes",
+   "exploited_by": "CISA",
+   "action": "Take the management interface off the internet now, then install the current hotfix.",
+   "sources": [
+    {
+     "name": "NVD",
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-152654"
+    },
+    {
+     "name": "BleepingComputer",
+     "url": "https://www.bleepingcomputer.com/news/security/cisa-confirms-sonicwall-auth-bypass-now-exploited-in-attacks/"
+    }
+   ],
+   "tag": "New"
+  },
+  {
+   "priority": "ACT NOW",
+   "tool": "Print management",
+   "level": "P1",
+   "area": "PaperCut",
+   "title": "PaperCut servers are taken over by chaining flaws",
+   "what": "A small number of targeted attacks combine up to four flaws to run code. All versions up to 26.0.7, 25.0.14 and 24.x.",
+   "cves": [
+    {
+     "id": "CVE-2026-160620",
+     "score": 9.2,
+     "by": "CVE record"
+    },
+    {
+     "id": "CVE-2026-160619",
+     "score": 9.2,
+     "by": "CVE record"
+    }
+   ],
+   "exploited": "reported",
+   "exploited_by": "PaperCut",
+   "action": "Update to 26.0.8 or 25.0.15. Until then, disconnect the server from the internet.",
+   "sources": [
+    {
+     "name": "NCSC-NL",
+     "url": "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0601"
+    },
+    {
+     "name": "Hacker News",
+     "url": "https://thehackernews.com/2026/12/papercut-ships-urgent-patches-after.html"
+    }
+   ],
+   "tag": "New"
+  },
+  {
+   "priority": "ACT NOW",
+   "tool": "IT inventory",
+   "level": "P1",
+   "area": "Teclib",
+   "title": "GLPI flaws are chained to run code on the server",
+   "what": "One flaw exposes sessions in versions before 9.5.2. The other runs code through the GenericObject plugin before 2.14.15.",
+   "cves": [
+    {
+     "id": "CVE-2026-52728",
+     "score": 8.9,
+     "by": "CVE record"
+    },
+    {
+     "id": "CVE-2020-15175",
+     "score": 7.4,
+     "by": "CVE record"
+    }
+   ],
+   "exploited": "yes",
+   "exploited_by": "CISA",
+   "action": "Update GLPI and the plugin. Reset administrator sessions and check the files directory for leaked logs.",
+   "sources": [
+    {
+     "name": "Hacker News",
+     "url": "https://thehackernews.com/2026/12/cisa-flags-4-actively-exploited-flaws.html"
+    },
+    {
+     "name": "NVD",
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-52728"
+    }
+   ],
+   "tag": "New"
+  },
+  {
+   "priority": "ASK SUPPLIER",
+   "tool": "Service desk",
+   "level": "P1",
+   "area": "Halo",
+   "title": "HaloPSA can be opened without login",
+   "what": "Self-hosted servers before 2.250.115 are being attacked and exploit code is public. Servers hosted by Halo are already updated.",
+   "cves": [
+    {
+     "id": "CVE-2026-160777",
+     "score": 9.8,
+     "by": "CVE record"
+    }
+   ],
+   "exploited": "yes",
+   "exploited_by": "Halo, NCSC-NL",
+   "action": "Ask your IT provider whether they host HaloPSA themselves, and when they updated it.",
+   "sources": [
+    {
+     "name": "NCSC-NL",
+     "url": "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0602"
+    },
+    {
+     "name": "BleepingComputer",
+     "url": "https://www.bleepingcomputer.com/news/security/halopsa-urges-self-hosted-users-to-go-offline-amid-zero-day-attacks/"
+    }
+   ],
+   "tag": "New"
+  },
+  {
+   "priority": "THIS WEEK",
+   "tool": "Single sign-on",
+   "level": "P0",
+   "area": "Red Hat",
+   "title": "Keycloak users can log in as someone else",
+   "what": "Someone with a valid account from a linked login provider can sign in as any local user, including administrators.",
+   "cves": [
+    {
+     "id": "CVE-2026-127227",
+     "score": 9.6,
+     "by": "CERT-EU"
+    }
+   ],
+   "exploited": "not stated",
+   "exploited_by": null,
+   "action": "Apply the update from the Red Hat advisory. Review which outside login providers are linked.",
+   "sources": [
+    {
+     "name": "CERT-EU",
+     "url": "https://cert.europa.eu/publications/security-advisories/2026-029/"
+    }
+   ],
+   "tag": "Open item",
+   "condition": "Only with linked login providers"
+  },
+  {
+   "priority": "THIS WEEK",
+   "tool": "Message broker",
+   "level": "P1",
+   "area": "Apache",
+   "title": "ActiveMQ runs attacker code when WebSockets are on",
+   "what": "A critical flaw in ActiveMQ Classic needs no login if the WebSocket transport is enabled.",
+   "cves": [],
+   "exploited": "not stated",
+   "exploited_by": null,
+   "action": "Update to 5.19.13 or 6.4.1, or switch WebSockets off.",
+   "sources": [
+    {
+     "name": "Hacker News",
+     "url": "https://thehackernews.com/2026/12/critical-apache-activemq-flaw-allows.html"
+    }
+   ],
+   "tag": "New"
+  },
+  {
+   "priority": "PLAN",
+   "tool": "Admin workstations",
+   "level": "P2",
+   "area": "Linux",
+   "title": "Vim can run commands when a file is opened",
+   "what": "A crafted text file is enough, even with strict modeline checks. Terminal Vim before 9.2.1608.",
+   "cves": [
+    {
+     "id": "CVE-2026-160591",
+     "score": 8.5,
+     "by": "CVE record"
+    }
+   ],
+   "exploited": "not stated",
+   "exploited_by": null,
+   "action": "Roll out the distribution update for Vim.",
+   "sources": [
+    {
+     "name": "Hacker News",
+     "url": "https://thehackernews.com/2026/12/vim-flaw-can-run-commands-when-users.html"
+    }
+   ],
+   "tag": "New"
+  },
+  {
+   "priority": "PLAN",
+   "tool": "Network monitoring",
+   "level": "P3",
+   "area": "Cacti",
+   "title": "Cacti allows new admin accounts without login",
+   "what": "Affects 1.2.0 to 1.2.31 on some nginx and PHP-FPM setups.",
+   "cves": [],
+   "exploited": "not stated",
+   "exploited_by": null,
+   "action": "Check whether the server uses nginx, and keep it off the internet.",
+   "sources": [
+    {
+     "name": "Hacker News",
+     "url": "https://thehackernews.com/2026/12/critical-cacti-flaw-lets-attackers.html"
+    }
+   ],
+   "tag": "New"
+  }
+ ],
+ "week": [
+  {
+   "priority": "ACT NOW",
+   "tool": "Print management",
+   "level": "P1",
+   "area": "PaperCut",
+   "title": "Warning before the patch: unknown flaws in PaperCut under attack",
+   "what": "PaperCut advised customers to disconnect servers until patches were released.",
+   "cves": [],
+   "exploited": "reported",
+   "exploited_by": "PaperCut",
+   "action": "Closed by the update listed today.",
+   "sources": [
+    {
+     "name": "SecurityWeek",
+     "url": "https://www.securityweek.com/papercut-ng-mf-zero-days-exploited-in-ai-assisted-attacks/"
+    }
+   ],
+   "tag": "New",
+   "first_reported": "2026-12-28"
+  }
+ ],
+ "breaches": [
+  {
+   "org": "Citrix Endpoint Management",
+   "exposed": "Customer data and credentials from the cloud service.",
+   "status": "confirmed",
+   "sources": [
+    {
+     "name": "Hacker News",
+     "url": "https://thehackernews.com/2026/12/citrix-says-hacker-stole-customer-data.html"
+    }
+   ]
+  },
+  {
+   "org": "Vodafone, digital business (UK)",
+   "exposed": "Limited information about some customers.",
+   "status": "confirmed",
+   "sources": [
+    {
+     "name": "SecurityWeek",
+     "url": "https://www.securityweek.com/uk-telecommunications-company-vodafone-says-digital-business-hit-by-a-cyberattack/"
+    }
+   ]
+  },
+  {
+   "org": "Springer Nature",
+   "exposed": "Not known yet. Some systems were taken offline on 24 Dec.",
+   "status": "confirmed",
+   "sources": [
+    {
+     "name": "BleepingComputer",
+     "url": "https://www.bleepingcomputer.com/news/security/academic-publishing-giant-springer-nature-hit-by-cyberattack/"
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "name": "BSI CERT-Bund",
+   "status": "read"
+  },
+  {
+   "name": "NCSC-NL",
+   "status": "read"
+  },
+  {
+   "name": "CERT-FR",
+   "status": "read"
+  },
+  {
+   "name": "CERT-EU",
+   "status": "read"
+  },
+  {
+   "name": "Microsoft MSRC",
+   "status": "read"
+  },
+  {
+   "name": "Microsoft Security Blog",
+   "status": "read"
+  },
+  {
+   "name": "Sophos",
+   "status": "read"
+  },
+  {
+   "name": "Google Cloud",
+   "status": "read"
+  },
+  {
+   "name": "Kubernetes",
+   "status": "read"
+  },
+  {
+   "name": "Ubuntu",
+   "status": "read"
+  },
+  {
+   "name": "Tenable",
+   "status": "read"
+  },
+  {
+   "name": "Chrome releases",
+   "status": "read"
+  },
+  {
+   "name": "Zero Day Initiative",
+   "status": "read"
+  },
+  {
+   "name": "Have I Been Pwned",
+   "status": "read"
+  },
+  {
+   "name": "FrenchBreaches",
+   "status": "read"
+  },
+  {
+   "name": "ZATAZ",
+   "status": "read"
+  },
+  {
+   "name": "BleepingComputer",
+   "status": "read"
+  },
+  {
+   "name": "The Hacker News",
+   "status": "read"
+  },
+  {
+   "name": "CISA exploited list",
+   "status": "read"
+  },
+  {
+   "name": "CVE List",
+   "status": "read"
+  },
+  {
+   "name": "CISA industrial advisories",
+   "status": "read"
+  },
+  {
+   "name": "PyPI",
+   "status": "read"
+  },
+  {
+   "name": "NIST NVD",
+   "status": "read"
+  },
+  {
+   "name": "SecurityWeek",
+   "status": "older copy",
+   "note": "29 Dec 08:10"
+  }
+ ]
+}
