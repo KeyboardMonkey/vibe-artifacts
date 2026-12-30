@@ -42,6 +42,34 @@
 <table>
   <tr>
     <td width="44%" valign="top">
+      <a href="https://togl.bukhari.dev/">
+        <picture>
+          <source media="(prefers-color-scheme: dark)" srcset="./assets/readme/togl-dark.png">
+          <img alt="The Togl window: a brightness bar and a volume bar above tiles such as HDR, Refresh rate, Dark mode, Bluetooth and Wi-Fi, each with its status" src="./assets/readme/togl-light.png" width="100%" loading="lazy">
+        </picture>
+      </a>
+    </td>
+    <td valign="top">
+      <sub><time datetime="2026-12-30">30 December 2026</time></sub>
+      <h3>Togl: Windows settings, one click each</h3>
+      <p><b>A small window next to the clock with 27 switches that show their live status.</b> HDR, refresh rate, dark mode, Bluetooth and more, without opening Settings.</p>
+      <ul>
+        <li>🎚️ Brightness and volume bars, for each screen and each sound device</li>
+        <li>🧩 Drag, resize and sort the tiles; the window adapts to its size</li>
+        <li>🕒 Three clocks, a currency converter, screenshot and note tiles</li>
+        <li>🔒 No account and no telemetry; open source, written in Rust</li>
+        <li>📦 One exe without an installer. It is not signed, so Windows asks before the first start</li>
+      </ul>
+      <p><a href="https://togl.bukhari.dev/"><b>Get Togl for Windows ↓</b></a> &nbsp;·&nbsp; <a href="https://github.com/KeyboardMonkey/Togl">source and guide</a></p>
+    </td>
+  </tr>
+</table>
+
+<details>
+<summary><b>Earlier drops</b></summary>
+<table>
+  <tr>
+    <td width="44%" valign="top">
       <a href="https://keyboardmonkey.github.io/vibe-artifacts/scheduled-tasks/daily-security-brief/">
         <picture>
           <source media="(prefers-color-scheme: dark)" srcset="./assets/readme/daily-security-brief-dark.png">
@@ -64,9 +92,6 @@
     </td>
   </tr>
 </table>
-
-<details>
-<summary><b>Earlier drops</b></summary>
 <table>
   <tr>
     <td width="44%" valign="top">
@@ -226,7 +251,7 @@
     <th colspan="2" align="left"><a id="scheduled-tasks"></a>⏰ Scheduled tasks <sup>1</sup></th>
   </tr>
   <tr>
-    <td><a href="https://keyboardmonkey.github.io/vibe-artifacts/scheduled-tasks/daily-security-brief/"><b>Daily security brief</b></a> 🆕<br><sub>Prompt for a Claude cloud task that matches new vulnerabilities and breaches to your own asset list and emails a brief with an HTML report (<a href="https://github.com/KeyboardMonkey/vibe-artifacts/blob/main/scheduled-tasks/daily-security-brief/PROMPT.md">prompt</a>)</sub></td>
+    <td><a href="https://keyboardmonkey.github.io/vibe-artifacts/scheduled-tasks/daily-security-brief/"><b>Daily security brief</b></a><br><sub>Prompt for a Claude cloud task that matches new vulnerabilities and breaches to your own asset list and emails a brief with an HTML report (<a href="https://github.com/KeyboardMonkey/vibe-artifacts/blob/main/scheduled-tasks/daily-security-brief/PROMPT.md">prompt</a>)</sub></td>
     <td align="right"><sub><a href="./scheduled-tasks">scheduled-tasks</a></sub></td>
   </tr>
   <tr>
@@ -287,7 +312,7 @@
     <td align="right"><sub><a href="./snapkeys">snapkeys</a></sub></td>
   </tr>
   <tr>
-    <th colspan="2" align="left"><a id="graduated"></a>🎓 Apps in their own repos <sup>14</sup></th>
+    <th colspan="2" align="left"><a id="graduated"></a>🎓 Apps in their own repos <sup>15</sup></th>
   </tr>
   <tr>
     <td><a href="https://urdu.cc/"><b>Nuqta</b></a><br><sub>Roman Urdu to Urdu script keyboard that works offline</sub></td>
@@ -304,6 +329,10 @@
   <tr>
     <td><a href="https://github.com/KeyboardMonkey/claude-ready"><b>Claude Ready</b></a><br><sub>Rules, settings, hooks, skills and MCP servers for setting up Claude Code and other coding agents on a new machine</sub></td>
     <td align="right"><sub><a href="https://github.com/KeyboardMonkey/claude-ready">claude-ready</a></sub></td>
+  </tr>
+  <tr>
+    <td><a href="https://togl.bukhari.dev/"><b>Togl</b></a> 🆕<br><sub>Windows app with one-click switches that show their live status: HDR, refresh rate, dark mode, Bluetooth and more, with brightness and volume bars</sub></td>
+    <td align="right"><sub><a href="https://github.com/KeyboardMonkey/Togl">togl</a></sub></td>
   </tr>
   <tr>
     <td><a href="https://llm.bukhari.dev/"><b>LLM Explorer</b></a><br><sub>The app behind LLM Fundamentals: an interactive guide to how LLMs work</sub></td>
