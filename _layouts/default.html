@@ -175,6 +175,7 @@ button { font: inherit; color: inherit; }
 }
 .vx h2[id$="latest-drop"] + table td:first-child a:hover img { transform: translateY(-2px); }
 .vx h2[id$="latest-drop"] + table td:last-child { padding: 8px 14px 8px 0; }
+.vx h2[id$="latest-drop"] + table td > sub { display: block; margin: 0 0 8px; font: 500 12px/1.3 var(--mono); }
 .vx h2[id$="latest-drop"] + table h3 { font: 700 25px/1.18 var(--sans); letter-spacing: -.022em; margin: 0 0 10px; }
 .vx h2[id$="latest-drop"] + table p { font-size: 14.5px; color: var(--muted); }
 .vx h2[id$="latest-drop"] + table p b { color: var(--ink); }
@@ -194,6 +195,59 @@ button { font: inherit; color: inherit; }
 }
 .vx h2[id$="latest-drop"] + table p:last-child a:first-child b { color: #fff; font-weight: 600; }
 .vx h2[id$="latest-drop"] + table p:last-child a:first-child:hover { text-decoration: none; filter: brightness(1.12); transform: translateY(-1px); }
+
+/* Earlier drops: the <details> under the feature card becomes a timeline that slides sideways */
+.drops { --edge: 20px; margin: 26px 0 0; }
+.drops-head { display: flex; align-items: center; gap: 8px; margin: 0 0 4px; }
+.vx .drops-head h3 { margin: 0 auto 0 0; font: 600 14.5px/1.3 var(--sans); color: var(--ink); }
+.vx .drops-head h3 span { margin-left: 8px; font: 500 11.5px/1 var(--mono); color: var(--faint); }
+.drops-nav {
+  display: inline-flex; align-items: center; justify-content: center; width: 40px; height: 40px; padding: 0;
+  border: 1px solid var(--line); border-radius: 50%; background: var(--surface); color: var(--ink-2); cursor: pointer;
+  transition: color .15s, border-color .15s, opacity .15s;
+}
+.drops-nav:hover { border-color: var(--faint); color: var(--ink); }
+.drops-nav:focus-visible { border-radius: 50%; }
+.drops-nav[aria-disabled="true"] { opacity: .38; cursor: default; border-color: var(--line); }
+.vx .drops-track {
+  display: flex; list-style: none; margin: 0 calc(var(--edge) * -1); padding: 8px var(--edge) 14px;
+  overflow-x: auto; overscroll-behavior-x: contain; scroll-snap-type: x mandatory; scroll-padding: 0 var(--edge);
+  scrollbar-width: none;
+}
+.drops-track::-webkit-scrollbar { display: none; }
+.vx .drops-track > li {
+  position: relative; flex: 0 0 min(292px, 78vw); margin: 0; padding: 0 16px 0 0; scroll-snap-align: start;
+  display: flex; flex-direction: column;
+}
+.vx .drops-track > li:last-child { flex-basis: min(276px, calc(78vw - 16px)); padding-right: 0; }
+/* the rail: a line through every stop, with a dot per release */
+.drops-track > li::before {
+  content: ""; position: absolute; left: 0; right: 0; top: 10px; height: 2px; background: var(--line);
+}
+.drops-track > li:last-child::before { right: 40%; background: linear-gradient(90deg, var(--line), transparent); }
+.drop-date {
+  position: relative; align-self: flex-start; display: flex; align-items: center; gap: 8px; height: 22px; margin: 0 0 10px;
+  padding-right: 10px; background: var(--bg); color: var(--muted); font: 500 12px/1 var(--mono);
+}
+.drop-date::before {
+  content: ""; width: 12px; height: 12px; border-radius: 50%; border: 2px solid var(--accent-text); background: var(--bg);
+  transition: background .15s;
+}
+.drops-track > li:hover .drop-date::before, .drops-track > li:focus-within .drop-date::before { background: var(--accent-text); }
+.drop {
+  flex: 1; display: block; overflow: hidden; border: 1px solid var(--line); border-radius: 14px;
+  background: var(--surface); color: var(--ink); transition: border-color .15s;
+}
+.drop:hover { text-decoration: none; border-color: var(--faint); }
+.drop:focus-visible { border-radius: 14px; }
+.drop img {
+  display: block; width: 100%; height: auto; aspect-ratio: 16 / 10; object-fit: cover; object-position: left top;
+  border-bottom: 1px solid var(--line); background: var(--sunken);
+}
+.drop b, .drop span { display: block; padding: 0 14px; }
+.drop b { margin-top: 12px; font-size: 14.5px; font-weight: 600; line-height: 1.35; }
+.drop span { margin: 5px 0 14px; color: var(--muted); font-size: 13px; line-height: 1.5; }
+.drop:hover b { color: var(--accent-text); }
 
 /* ---------- the shelf ---------- */
 .shelf {
@@ -411,6 +465,70 @@ a.t:focus-visible { outline: 0; }
 
   if (!body.classList.contains('is-home') && !root.querySelector('a[href$="#search"]')) { wrapTables(); return; }
   body.classList.add('is-home');
+
+  /* ---- Latest drop: the tables folded into "Earlier drops" become a timeline slider ---- */
+  function buildTimeline() {
+    var h2 = root.querySelector('h2[id$="latest-drop"]');
+    var latest = h2 && h2.nextElementSibling;
+    var box = latest && latest.nextElementSibling;
+    if (!box || box.tagName !== 'DETAILS') return;
+    var track = E('ol', 'drops-track');
+    Array.prototype.slice.call(box.querySelectorAll('table'), 0, 10).forEach(function (card) {
+      var time = card.querySelector('time'), title = card.querySelector('h3');
+      var link = card.querySelector('a[href]'), pic = card.querySelector('picture'), lead = card.querySelector('p b');
+      if (!time || !title || !link) return;
+      var li = E('li'), date = E('div', 'drop-date'), a = E('a', 'drop');
+      date.appendChild(time);
+      a.href = link.getAttribute('href');
+      if (pic) { pic.querySelector('img').alt = ''; a.appendChild(pic); }
+      var name = E('b', '', title.textContent); name.dir = 'auto';
+      a.appendChild(name);
+      if (lead) a.appendChild(E('span', '', lead.textContent));
+      li.appendChild(date); li.appendChild(a); track.appendChild(li);
+    });
+    var stops = track.children.length;
+    if (!stops) return;
+
+    var sec = E('section', 'drops'), head = E('div', 'drops-head'), h = E('h3', '', 'Earlier drops');
+    h.id = 'earlier-drops'; sec.setAttribute('aria-labelledby', h.id);
+    h.appendChild(E('span', '', stops));
+    head.appendChild(h);
+    function nav(label, path, dir) {
+      var b = E('button', 'drops-nav'); b.type = 'button'; b.setAttribute('aria-label', label);
+      b.innerHTML = '<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="' + path + '"/></svg>';
+      b.addEventListener('click', function () { slide(dir); });
+      head.appendChild(b);
+      return b;
+    }
+    var newer = nav('Newer releases', 'm15 5-7 7 7 7', -1), older = nav('Older releases', 'm9 5 7 7-7 7', 1);
+    var calm = window.matchMedia('(prefers-reduced-motion: reduce)');
+    function slide(dir) {
+      var step = track.children[0].getBoundingClientRect().width;
+      var by = Math.max(1, Math.floor(track.clientWidth / step)) * step;
+      track.scrollBy({ left: dir * by, behavior: calm.matches ? 'auto' : 'smooth' });
+    }
+    function edges() {
+      var max = track.scrollWidth - track.clientWidth;
+      newer.hidden = older.hidden = max < 2;
+      newer.setAttribute('aria-disabled', String(track.scrollLeft < 2));
+      older.setAttribute('aria-disabled', String(track.scrollLeft > max - 2));
+    }
+    track.addEventListener('scroll', edges, { passive: true });
+    window.addEventListener('resize', edges);
+    track.addEventListener('keydown', function (e) {
+      var links = Array.prototype.slice.call(track.querySelectorAll('a.drop')), i = links.indexOf(doc.activeElement);
+      var to = { ArrowLeft: i - 1, ArrowRight: i + 1, Home: 0, End: links.length - 1 }[e.key];
+      if (i < 0 || to === undefined || e.ctrlKey || e.metaKey || e.altKey) return;
+      e.preventDefault();
+      if (!links[to]) return;
+      links[to].focus({ preventScroll: true });
+      links[to].parentNode.scrollIntoView({ block: 'nearest', inline: 'nearest', behavior: calm.matches ? 'auto' : 'smooth' });
+    });
+    sec.appendChild(head); sec.appendChild(track);
+    root.replaceChild(sec, box);
+    edges();
+  }
+  buildTimeline();
 
   /* ---- README links are written for github.com: point folder and .md links at the repo ---- */
   if (REPO) root.querySelectorAll('a[href^="./"]').forEach(function (a) {

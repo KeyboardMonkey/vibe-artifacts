@@ -33,17 +33,24 @@
 
 ## ✨ Latest drop
 
+<!--
+  A new release: paste its table directly below this note and move the table that was there to the top of "Earlier drops".
+  Each table carries its own date. The live page turns "Earlier drops" into the timeline and shows the newest ten.
+  Leave no blank line inside the <details> block.
+-->
+
 <table>
   <tr>
     <td width="44%" valign="top">
       <a href="https://keyboardmonkey.github.io/vibe-artifacts/scheduled-tasks/daily-security-brief/">
         <picture>
           <source media="(prefers-color-scheme: dark)" srcset="./assets/readme/daily-security-brief-dark.png">
-          <img alt="Sample security brief: a red headline panel with counts per priority, followed by three insights" src="./assets/readme/daily-security-brief-light.png" width="100%">
+          <img alt="Sample security brief: a red headline panel with counts per priority, followed by three insights" src="./assets/readme/daily-security-brief-light.png" width="100%" loading="lazy">
         </picture>
       </a>
     </td>
     <td valign="top">
+      <sub><time datetime="2026-12-30">30 December 2026</time></sub>
       <h3>A daily security brief for your own tools</h3>
       <p><b>A prompt that turns Claude into a scheduled cloud task.</b> Every morning it checks 24 official and news sources against your asset list and emails you what matters.</p>
       <ul>
@@ -57,6 +64,110 @@
     </td>
   </tr>
 </table>
+
+<details>
+<summary><b>Earlier drops</b></summary>
+<table>
+  <tr>
+    <td width="44%" valign="top">
+      <a href="https://keyboardmonkey.github.io/vibe-artifacts/car-comparison/">
+        <picture>
+          <source media="(prefers-color-scheme: dark)" srcset="./assets/readme/car-comparison-dark.png">
+          <img alt="Plug-in hybrid comparison: scale drawings of the BYD Atto 2, BYD Seal U and Mercedes E-Class saloon" src="./assets/readme/car-comparison-light.png" width="100%" loading="lazy">
+        </picture>
+      </a>
+    </td>
+    <td valign="top">
+      <sub><time datetime="2026-12-26">26 December 2026</time></sub>
+      <h3>Plug-in hybrids: new BYD or used E-Class?</h3>
+      <p><b>Every used E 300 e and E 300 de saloon I could find up to €35,000, next to the new BYDs.</b> The E-Class costs about as much per year as a new Atto 2.</p>
+      <ul>
+        <li>🔎 38 real cars with service, accident, battery, warranty and seller details</li>
+        <li>💶 Yearly cost that adjusts to distance, charging and no-claims class</li>
+        <li>💬 A ready German message with the questions to ask the seller</li>
+        <li>🔧 Service intervals, recalls and known faults</li>
+        <li>📋 Full specs by trim, with a differences-only view</li>
+      </ul>
+      <p><a href="https://keyboardmonkey.github.io/vibe-artifacts/car-comparison/"><b>Open the comparison →</b></a> &nbsp;·&nbsp; <a href="./car-comparison">notes and sources</a></p>
+    </td>
+  </tr>
+</table>
+<table>
+  <tr>
+    <td width="44%" valign="top">
+      <a href="https://github.com/KeyboardMonkey/vibe-artifacts/tree/main/snapkeys">
+        <picture>
+          <source media="(prefers-color-scheme: dark)" srcset="./assets/readme/snapkeys-dark.png">
+          <img alt="Illustration of SnapKeys: Left Alt, Left Shift and 4, with a selection being dragged on a dimmed desktop" src="./assets/readme/snapkeys-light.png" width="100%" loading="lazy">
+        </picture>
+      </a>
+    </td>
+    <td valign="top">
+      <sub><time datetime="2026-12-25">25 December 2026</time></sub>
+      <h3>SnapKeys: macOS screenshot keys for Windows</h3>
+      <p><b>A 22 KB tray app with two global hotkeys.</b> Press the keys in any app and the screenshot is saved, named by date and time.</p>
+      <ul>
+        <li>🖥️ Left Alt + Left Shift + 3 captures the full screen</li>
+        <li>✂️ Left Alt + Left Shift + 4 lets you drag a selection</li>
+        <li>📁 Saves PNGs straight to Pictures\Screenshots</li>
+        <li>🪟 Handles several monitors: separate files or one image</li>
+        <li>🔌 Works offline, with nothing else to install</li>
+      </ul>
+      <p><a href="https://github.com/KeyboardMonkey/vibe-artifacts/raw/main/snapkeys/SnapKeys.exe"><b>Download SnapKeys.exe ↓</b></a> &nbsp;·&nbsp; <a href="./snapkeys">source and setup</a></p>
+    </td>
+  </tr>
+</table>
+<table>
+  <tr>
+    <td width="44%" valign="top">
+      <a href="https://keyboardmonkey.github.io/vibe-artifacts/black-friday-de/">
+        <picture>
+          <source media="(prefers-color-scheme: dark)" srcset="./assets/readme/black-friday-de-dark.png">
+          <img alt="Preview of Black Friday 2026: the Germany deal check" src="./assets/readme/black-friday-de-light.png" width="100%" loading="lazy">
+        </picture>
+      </a>
+    </td>
+    <td valign="top">
+      <sub><time datetime="2026-12-05">5 December 2026</time></sub>
+      <h3>Black Friday 2026: the Germany deal check</h3>
+      <p><b>A 34-deal tracker, re-checked for buying from Germany.</b> Which deals held up in 2026, what they cost in euros, and which to skip.</p>
+      <ul>
+        <li>🏷️ Price stickers that cross out the tracker's wrong discounts</li>
+        <li>🎚️ Value sliders that re-rank the shortlist as you drag</li>
+        <li>🧺 A basket that adds up the total and your savings</li>
+        <li>🔎 All 34 deals: search, filter, sort, sources</li>
+        <li>🌗 Light and dark mode, phone-friendly</li>
+      </ul>
+      <p><a href="https://keyboardmonkey.github.io/vibe-artifacts/black-friday-de/"><b>Open the deal check ↗</b></a> &nbsp;·&nbsp; <a href="./black-friday-de">source and sources</a></p>
+    </td>
+  </tr>
+</table>
+<table>
+  <tr>
+    <td width="44%" valign="top">
+      <a href="https://keyboardmonkey.github.io/vibe-artifacts/newborn-care/">
+        <picture>
+          <source media="(prefers-color-scheme: dark)" srcset="./assets/readme/newborn-care-dark.png">
+          <img alt="Preview of Newborn Care · نوزائیدہ کی خوراک" src="./assets/readme/newborn-care-light.png" width="100%" loading="lazy">
+        </picture>
+      </a>
+    </td>
+    <td valign="top">
+      <sub><time datetime="2026-12-05">5 December 2026</time></sub>
+      <h3>Newborn Care · نوزائیدہ کی خوراک</h3>
+      <p><b>Formula milk chart for a newborn boy, in Urdu.</b> How much, how often and how to make the bottle, from day one to week thirteen.</p>
+      <ul>
+        <li>🍒 Stomach size by day: cherry, walnut, apricot, egg</li>
+        <li>🍼 Week 1 per feed, then a weekly bar chart from WHO boy medians</li>
+        <li>🧪 WHO 8-step bottle prep: 70 °C water, 2-hour rule</li>
+        <li>🇵🇰 Pakistan-specific: ghutti and honey, load-shedding, summer heat</li>
+        <li>🌗 Light and dark mode, right-to-left, phone-friendly</li>
+      </ul>
+      <p><a href="https://keyboardmonkey.github.io/vibe-artifacts/newborn-care/"><b>Open Newborn Care ↗</b></a> &nbsp;·&nbsp; <a href="./newborn-care">source and sources</a></p>
+    </td>
+  </tr>
+</table>
+</details>
 
 ## 🗂️ The shelf
 
