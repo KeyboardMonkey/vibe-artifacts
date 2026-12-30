@@ -82,7 +82,7 @@ Search Gmail for messages you sent in the last 7 days with a subject that starts
 
 ### Step 2. Get the scripts
 
-They live in a public repository. Both the version and the checksum are fixed, so nobody can change what you run.
+Work in your working directory, not in `/tmp`, so that the files can be attached later. The scripts live in a public repository. Both the version and the checksum are fixed, so nobody can change what you run.
 
 ```bash
 BASE=https://raw.githubusercontent.com/KeyboardMonkey/vibe-artifacts/420010e54e38a2d2d950ba00397888859c45faec/scheduled-tasks/daily-security-brief
@@ -157,8 +157,8 @@ Use the first rule that fits.
 
 | Priority | When |
 |---|---|
-| ACT NOW | P0 or P1 tool, exploited or attacks reported. Or a P0 tool, score 9.0 or higher, no login needed |
 | ASK SUPPLIER | Equipment or a service that a supplier runs, and you cannot tell whether it is affected |
+| ACT NOW | P0 or P1 tool, exploited or attacks reported. Or a P0 tool, score 9.0 or higher, no login needed |
 | THIS WEEK | Exploited in a P2 to P4 tool. Or P0 or P1 with a score of 7.0 or higher. Or P0 or P1 without a score, if publicly demonstrated or unpatched |
 | PLAN | Any other match, and vendor deadlines |
 
